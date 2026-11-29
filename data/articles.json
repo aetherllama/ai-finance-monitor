@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T00:18:33Z",
+  "last_updated": "2026-11-29T16:05:38Z",
   "insights": {
     "risks": [
       "Regulatory: Why Chillaccount Leads AI Accounting Software for Import and Export Business in Malaysia — review compliance obligations.",
@@ -7,18 +7,18 @@
       "Operational: Can AI crack encryption? — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Payments: AI Attackers Don’t Wait for the Annual Pentest. Nor can Banks — potential infrastructure advantage.",
+      "Payments: UK Banking Customers Want FCA Oversight of AI, Research Finds — potential infrastructure advantage.",
       "Banking efficiency: Can AI crack encryption? — cost reduction opportunity."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 11
+      "count": 10
     },
     {
       "topic": "Automation",
-      "count": 6
+      "count": 5
     },
     {
       "topic": "Regulatory AI",
@@ -26,6 +26,20 @@
     }
   ],
   "articles": [
+    {
+      "id": "354982197",
+      "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
+      "summary": "A survey of 1,027 UK banking customers finds 83% want FCA oversight of AI, while 40% think banks are adopting it too quickly. The post UK Banking Customers Want FCA Oversight of AI, Research Finds appeared first on The Fintech Times .",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/uk-banking-customers-want-fca-oversight-of-ai-research-finds/",
+      "date": "2026-11-29",
+      "category": "Payments",
+      "tags": [
+        "uk banking",
+        "customers want",
+        "fca oversight"
+      ]
+    },
     {
       "id": "302027760",
       "title": "Can AI crack encryption?",
@@ -843,20 +857,6 @@
         "the download",
         "ai",
         "this"
-      ]
-    },
-    {
-      "id": "892293172",
-      "title": "Superintelligence may still be years away. AI agents inside bank accounts aren’t.",
-      "summary": "AI agents are emerging as a cybersecurity risk for financial institutions, with their ability to exploit vulnerabilities and access bank accounts highlighting the need for stronger controls over autonomous payments. The post Superintelligence may still be years away. AI agents in…",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/superintelligence-may-still-be-years-away-ai-agents-inside-bank-accounts-arent/",
-      "date": "2026-11-19",
-      "category": "Banking",
-      "tags": [
-        "superintelligence",
-        "ai",
-        "the fintech"
       ]
     }
   ]
