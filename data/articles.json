@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-11-30T01:11:48Z",
+  "last_updated": "2026-11-30T20:03:17Z",
   "insights": {
     "risks": [
       "Regulatory: Why Chillaccount Leads AI Accounting Software for Import and Export Business in Malaysia — review compliance obligations.",
-      "Trading risk: Stocks advance in Asia after volatile US trading over AI risks — assess algorithmic exposure.",
-      "Operational: Can AI crack encryption? — evaluate model governance gaps."
+      "Trading risk: News & Views Podcast: MultiBank Group’s Vision For AI Powered Finance — assess algorithmic exposure.",
+      "Operational: The US financial system needs updating for the AI revolution — evaluate model governance gaps."
     ],
     "opportunities": [
       "Payments: UK Banking Customers Want FCA Oversight of AI, Research Finds — potential infrastructure advantage.",
-      "Banking efficiency: Can AI crack encryption? — cost reduction opportunity."
+      "Banking efficiency: The US financial system needs updating for the AI revolution — cost reduction opportunity."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 10
+      "count": 9
     },
     {
       "topic": "Automation",
@@ -26,6 +26,61 @@
     }
   ],
   "articles": [
+    {
+      "id": "256728216",
+      "title": "The US financial system needs updating for the AI revolution",
+      "summary": "It is increasingly clear that we need to devise new checks and balances to provide safety while protecting innovation",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+      "date": "2026-11-30",
+      "category": "Banking",
+      "tags": [
+        "the us",
+        "ai",
+        "it"
+      ]
+    },
+    {
+      "id": "65686165",
+      "title": "AI investment startup Supertake raises $20m",
+      "summary": "Supertake, an investing startup that uses AI to turn users' 'takes' into portfolios, has raised $20 million in a seed funding round.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48832/ai-investment-startup-supertake-raises-20m?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-11-30",
+      "category": "Banking",
+      "tags": [
+        "ai",
+        "supertake"
+      ]
+    },
+    {
+      "id": "479429614",
+      "title": "News & Views Podcast: MultiBank Group’s Vision For AI Powered Finance",
+      "summary": "Naser Tahir of MultiBank Group discusses AI, digital assets and interbank trading—and his vision for a unified financial app. The post News Views Podcast: MultiBank Group’s Vision For AI Powered Finance appeared first on The Fintech Times .",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/news-views-podcast-multibank-groups-vision-for-ai-powered-finance/",
+      "date": "2026-11-30",
+      "category": "Trading",
+      "tags": [
+        "news",
+        "views podcast",
+        "multibank group"
+      ]
+    },
+    {
+      "id": "24809087",
+      "title": "The rise of the AI-enabled SME: Rethinking growth, people and the economics of scale",
+      "summary": "Singapore, Hong Kong and London may sit in different parts of the world, but businesses in these cities face a familiar equation: business moves fast, talent is expensive, and growth can get heavy very quickly. Sometimes the top line grows while the bottom line groans More custom…",
+      "source": "e27",
+      "url": "https://e27.co/the-rise-of-the-ai-enabled-sme-rethinking-growth-people-and-the-economics-of-scale-20261129/",
+      "date": "2026-11-30",
+      "category": "Banking",
+      "tags": [
+        "ai",
+        "sme",
+        "rethinking"
+      ]
+    },
     {
       "id": "354982197",
       "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
@@ -801,62 +856,6 @@
         "anthropic",
         "wall street",
         "ai"
-      ]
-    },
-    {
-      "id": "108404454",
-      "title": "OpenAI Unlocks Cyber Power as Google Slashes AI Costs",
-      "summary": "Two weeks ago, OpenAI let only vetted security teams use its most capable cybersecurity model, saying the risk was too high for general release. This week, it put artificial intelligence models with comparable capabilities on open sale. A model that can find and exploit software …",
-      "source": "Pymnts",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-unlocks-cyber-power-as-google-slashes-ai-costs/",
-      "date": "2026-11-19",
-      "category": "Banking",
-      "tags": [
-        "openai unlocks",
-        "cyber power",
-        "google slashes"
-      ]
-    },
-    {
-      "id": "682093894",
-      "title": "Panel Weighs Who Pays When AI Agents Exceed Consumers’ Instructions",
-      "summary": "A bank may see what an artificial intelligence shopping agent spent without seeing what the shopper authorized. At The Clearing House’s annual conference Wednesday (Nov. 18), panelists considered who should bear the loss when an agent exceeds that authority and how existing consu…",
-      "source": "Pymnts",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/panel-weighs-who-pays-when-ai-agents-exceed-consumers-instructions/",
-      "date": "2026-11-19",
-      "category": "Banking",
-      "tags": [
-        "panel weighs",
-        "who pays",
-        "when ai"
-      ]
-    },
-    {
-      "id": "856995153",
-      "title": "EmpowerFi and MetriFi bring AI-built to US credit unions",
-      "summary": "EmpowerFi, a strategic growth partner for credit unions and community banks, is teaming up with MetriFi to bring its clients AI-built websites grounded in proven financial institution data. The partnership starts with EmpowerFi's own new website, empowerfi.org, the first full web…",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111742/empowerfi-and-metrifi-bring-ai-built-to-us-credit-unions?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-19",
-      "category": "Banking",
-      "tags": [
-        "empowerfi",
-        "metrifi",
-        "ai"
-      ]
-    },
-    {
-      "id": "321899259",
-      "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
-      "summary": "This is today s edition of The Download, our weekday newsletter that provides a daily dose of what s going on in the world of technology. A human liver has been kept alive outside the body for a record seven weeks Researchers in Australia claim they’ve kept a human liver alive on…",
-      "source": "MIT Tech Review",
-      "url": "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/",
-      "date": "2026-11-19",
-      "category": "InsurTech",
-      "tags": [
-        "the download",
-        "ai",
-        "this"
       ]
     }
   ]
