@@ -1,14 +1,13 @@
 {
-  "last_updated": "2026-11-30T20:03:17Z",
+  "last_updated": "2026-12-02T04:10:03Z",
   "insights": {
     "risks": [
-      "Regulatory: Why Chillaccount Leads AI Accounting Software for Import and Export Business in Malaysia — review compliance obligations.",
       "Trading risk: News & Views Podcast: MultiBank Group’s Vision For AI Powered Finance — assess algorithmic exposure.",
-      "Operational: The US financial system needs updating for the AI revolution — evaluate model governance gaps."
+      "Operational: The most impressive AI number this month is also the least checked — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Payments: UK Banking Customers Want FCA Oversight of AI, Research Finds — potential infrastructure advantage.",
-      "Banking efficiency: The US financial system needs updating for the AI revolution — cost reduction opportunity."
+      "Payments: GITEX GLOBAL 2026 Maps Sovereign Data and AI Infrastructure Shifts — potential infrastructure advantage.",
+      "Banking efficiency: The most impressive AI number this month is also the least checked — cost reduction opportunity."
     ]
   },
   "trending": [
@@ -18,14 +17,136 @@
     },
     {
       "topic": "Automation",
-      "count": 5
-    },
-    {
-      "topic": "Regulatory AI",
-      "count": 1
+      "count": 6
     }
   ],
   "articles": [
+    {
+      "id": "386198349",
+      "title": "The most impressive AI number this month is also the least checked",
+      "summary": "On 17 September, Singapore s trade data produced a number that travelled fast: non-oil domestic exports (NODX) rose 46.2 per cent year-on-year in August, driven by a 131.8 per cent surge in electronics shipments. Personal computers were up 237.9 per cent. Integrated circuits rose…",
+      "source": "e27",
+      "url": "https://e27.co/the-most-impressive-ai-number-this-month-is-also-the-least-checked-20261201/",
+      "date": "2026-12-02",
+      "category": "Banking",
+      "tags": [
+        "ai",
+        "on",
+        "september"
+      ]
+    },
+    {
+      "id": "984862076",
+      "title": "Veridox raises $6.5m to help insurers take on AI fraud",
+      "summary": "UK startup Veridox has raised $6.5 million in seed funding for its AI platform that helps organisations such as banks and insurers detect fraud and investigate suspicious evidence.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48842/veridox-raises-65m-to-help-insurers-take-on-ai-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-01",
+      "category": "Banking",
+      "tags": [
+        "veridox",
+        "ai",
+        "uk"
+      ]
+    },
+    {
+      "id": "721637584",
+      "title": "AWS launches specialised AI for financial services",
+      "summary": "Amazon Web Services has launched a financial services industry catalogue for its Quick AI workspace, providing users with pre-built plugins, agents, skills, and connectors to domain-specific data providers.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-01",
+      "category": "Banking",
+      "tags": [
+        "aws",
+        "ai",
+        "amazon web"
+      ]
+    },
+    {
+      "id": "266371285",
+      "title": "Finalytics.ai scores AmeriCU Credit Union deal",
+      "summary": "Finalytics.ai, the AI personalization and decisioning platform for credit unions and community banks, today announced that AmeriCU Credit Union, one of New York’s largest credit unions, has selected Finalytics to personalize its digital experience in real time.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111820/finalyticsai-scores-americu-credit-union-deal?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-01",
+      "category": "Banking",
+      "tags": [
+        "finalytics",
+        "americu credit",
+        "union"
+      ]
+    },
+    {
+      "id": "109134405",
+      "title": "Saturn sets sights on helping advice firms retool for AI era",
+      "summary": "Saturn, the technology-led transformation partner for UK financial adviser firms, has set out its ambition to help advice businesses reimagine how they operate and make the most of the AI opportunity.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111822/saturn-sets-sights-on-helping-advice-firms-retool-for-ai-era?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-01",
+      "category": "Banking",
+      "tags": [
+        "saturn",
+        "ai",
+        "uk"
+      ]
+    },
+    {
+      "id": "280613772",
+      "title": "GITEX GLOBAL 2026 Maps Sovereign Data and AI Infrastructure Shifts",
+      "summary": "GITEX GLOBAL 2026 will spotlight the infrastructure powering the AI economy, with major cloud and data providers showcasing advances in AI sovereignty, governed data, data centres and high-speed networks. The post GITEX GLOBAL 2026 Maps Sovereign Data and AI Infrastructure Shifts…",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/gitex-global-2026-maps-sovereign-data-and-ai-infrastructure-shifts/",
+      "date": "2026-12-01",
+      "category": "Payments",
+      "tags": [
+        "gitex global",
+        "maps sovereign",
+        "data"
+      ]
+    },
+    {
+      "id": "288398068",
+      "title": "The littlest companies could have the biggest AI profits",
+      "summary": "A 133-year-old Singaporean soy sauce company is proof that the lowest-tech and smallest businesses might have the biggest opportunities to use AI to generate profits, relative to their enterprise size. Both Singapore and Malaysia are renowned as high-tech manufacturing economies,…",
+      "source": "e27",
+      "url": "https://e27.co/the-littlest-companies-could-have-the-biggest-ai-profits-20261129/",
+      "date": "2026-12-01",
+      "category": "Banking",
+      "tags": [
+        "ai",
+        "singaporean",
+        "both singapore"
+      ]
+    },
+    {
+      "id": "543318947",
+      "title": "Expect global banking regulations to focus on emerging AI risks, private credit, and digital assets in 2027, said Fitch Ratings.",
+      "summary": "Expect global banking regulations to focus on emerging AI risks, private credit, and digital assets in 2027, said Fitch Ratings.",
+      "source": "Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/banking-technology/in-focus/banking-regulators-target-ai-risks-and-private-credit-in-2027",
+      "date": "2026-12-01",
+      "category": "Banking",
+      "tags": [
+        "expect",
+        "ai",
+        "fitch ratings"
+      ]
+    },
+    {
+      "id": "580445685",
+      "title": "PT Bank DBS Indonesia is automating routine work whilst retraining employees for roles requiring data analysis, risk management, and decision-making, as artificial intelligence (AI) changes the skills the bank needs.",
+      "summary": "PT Bank DBS Indonesia is automating routine work whilst retraining employees for roles requiring data analysis, risk management, and decision-making, as artificial intelligence (AI) changes the skills the bank needs.",
+      "source": "Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/exclusive/dbs-indonesia-retrains-staff-ai-automates-routine-work",
+      "date": "2026-12-01",
+      "category": "Banking",
+      "tags": [
+        "pt bank",
+        "dbs indonesia",
+        "ai"
+      ]
+    },
     {
       "id": "256728216",
       "title": "The US financial system needs updating for the AI revolution",
@@ -731,131 +852,6 @@
         "former",
         "ai",
         "wall street"
-      ]
-    },
-    {
-      "id": "443123665",
-      "title": "Anthropic shares tumble as AI giant swept up in tech sell-off",
-      "summary": "Shares of Claude developer under pressure a day after blockbuster Wall Street debut",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/23fa83d8-e078-4853-959e-bd1f19d14ff5?syn-25a6b1a6=1",
-      "date": "2026-11-20",
-      "category": "Banking",
-      "tags": [
-        "anthropic",
-        "ai",
-        "shares"
-      ]
-    },
-    {
-      "id": "56363691",
-      "title": "Curvestone AI launches financial promotions and website monitoring to automate adviser oversight",
-      "summary": "Curvestone AI, the AI compliance and oversight platform for regulated financial services, has today launched financial promotions monitoring and website monitoring for regulated advice firms of every size, from mortgage and protection networks and their appointed representatives …",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111749/curvestone-ai-launches-financial-promotions-and-website-monitoring-to-automate-adviser-oversight?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-20",
-      "category": "RegTech",
-      "tags": [
-        "curvestone ai",
-        "ai",
-        "da"
-      ]
-    },
-    {
-      "id": "166527460",
-      "title": "Ecosystem Roundup: Singapore fintechs pour money into AI, but just 11 per cent run agents live",
-      "summary": "Singapore’s fintechs have embraced AI faster than almost anyone, but they have not handed it the keys. A new Kapronasia brief, co-published with Airwallex and the Singapore FinTech Association, finds 86% of Singapore fintechs already deploy AI, against 65% of the city-state’s tra…",
-      "source": "e27",
-      "url": "https://e27.co/ecosystem-roundup-singapore-fintechs-pour-money-into-ai-but-just-11-per-cent-run-agents-live-20261120/",
-      "date": "2026-11-20",
-      "category": "Payments",
-      "tags": [
-        "ecosystem roundup",
-        "singapore",
-        "ai"
-      ]
-    },
-    {
-      "id": "695579241",
-      "title": "After OpenAI and Anthropic, Mistral goes further with a full APAC HQ in Singapore",
-      "summary": "Every big AI lab now has a Singapore story. OpenAI chose the city-state for its first Applied AI Lab outside the US. Last month, Anthropic opened an office here and signed an AI safety testing pact with the government. Now Mistral AI, Europe’s best-known model maker, has gone a s…",
-      "source": "e27",
-      "url": "https://e27.co/after-openai-and-anthropic-mistral-goes-further-with-a-full-apac-hq-in-singapore-20261120/",
-      "date": "2026-11-20",
-      "category": "Banking",
-      "tags": [
-        "after openai",
-        "anthropic",
-        "mistral"
-      ]
-    },
-    {
-      "id": "479967054",
-      "title": "AI should change wealth management’s economics, not just its margins",
-      "summary": "Implementation of Artificial intelligence (AI) across the industry is giving wealth firms a choice in how they use the savings it generates, whether to lower fees, serve smaller accounts, improve access to financial advisers or retain the savings as profit. However, these benefit…",
-      "source": "e27",
-      "url": "https://e27.co/ai-should-change-wealth-managements-economics-not-just-its-margins-20261119/",
-      "date": "2026-11-20",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "implementation",
-        "artificial"
-      ]
-    },
-    {
-      "id": "135070148",
-      "title": "The quiet identity crisis behind AI productivity gains",
-      "summary": "My work in organisational psychology and clinical practice has increasingly brought me into conversations about how AI is changing people s sense of professional identity. One client, whose identifying details have been changed to protect confidentiality, leads a research team at…",
-      "source": "e27",
-      "url": "https://e27.co/the-quiet-identity-crisis-behind-ai-productivity-gains-20261116/",
-      "date": "2026-11-20",
-      "category": "Payments",
-      "tags": [
-        "ai",
-        "my",
-        "one"
-      ]
-    },
-    {
-      "id": "861115431",
-      "title": "Fintech firms face rising cybersecurity risks as AI advances, prompting greater investment in security measures to protect payment systems and customer trust.",
-      "summary": "Fintech firms face rising cybersecurity risks as AI advances, prompting greater investment in security measures to protect payment systems and customer trust.",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/news/fintech-firms-rethink-cybersecurity-ai-advances",
-      "date": "2026-11-20",
-      "category": "Payments",
-      "tags": [
-        "fintech",
-        "ai"
-      ]
-    },
-    {
-      "id": "313062108",
-      "title": "FCA opens AI Spotlight Observatory",
-      "summary": "The UK's Financial Conduct Authority has launched a platform bringing together real-world examples of AI adoption across financial services as it seeks to help firms identify emerging trends and opportunities.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48787/fca-opens-ai-spotlight-observatory?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-20",
-      "category": "Banking",
-      "tags": [
-        "fca",
-        "ai spotlight",
-        "observatory the"
-      ]
-    },
-    {
-      "id": "976535625",
-      "title": "Anthropic shares jump 17% after record Wall Street listing",
-      "summary": "AI group led by Dario Amodei raises $81bn in upsized public offering",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/2b203097-7c61-464f-810f-962912a133dd?syn-25a6b1a6=1",
-      "date": "2026-11-19",
-      "category": "Banking",
-      "tags": [
-        "anthropic",
-        "wall street",
-        "ai"
       ]
     }
   ]
