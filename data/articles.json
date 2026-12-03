@@ -1,13 +1,14 @@
 {
-  "last_updated": "2026-12-02T04:10:03Z",
+  "last_updated": "2026-12-03T08:49:32Z",
   "insights": {
     "risks": [
-      "Trading risk: News & Views Podcast: MultiBank Group’s Vision For AI Powered Finance — assess algorithmic exposure.",
-      "Operational: The most impressive AI number this month is also the least checked — evaluate model governance gaps."
+      "Regulatory: Narrative raises $30 Million for AI-powered compliance judgement — review compliance obligations.",
+      "Operational: Banks Hold the Data AI Labs Want, and the Upper Hand — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Payments: GITEX GLOBAL 2026 Maps Sovereign Data and AI Infrastructure Shifts — potential infrastructure advantage.",
-      "Banking efficiency: The most impressive AI number this month is also the least checked — cost reduction opportunity."
+      "Payments: Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit — potential infrastructure advantage.",
+      "Banking efficiency: Banks Hold the Data AI Labs Want, and the Upper Hand — cost reduction opportunity.",
+      "InsurTech: Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap — underwriting modernisation potential."
     ]
   },
   "trending": [
@@ -17,10 +18,240 @@
     },
     {
       "topic": "Automation",
-      "count": 6
+      "count": 4
+    },
+    {
+      "topic": "Regulatory AI",
+      "count": 1
+    },
+    {
+      "topic": "Credit & Underwriting",
+      "count": 1
+    },
+    {
+      "topic": "Risk Management",
+      "count": 1
+    },
+    {
+      "topic": "Customer Service AI",
+      "count": 1
+    },
+    {
+      "topic": "Payments AI",
+      "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "65339702",
+      "title": "Narrative raises $30 Million for AI-powered compliance judgement",
+      "summary": "Narrative, a New York-based AI platform that provides a \"judgment layer\" for compliance and risk across regulated businesses such as banks and fintechs, has emerged from stealth with $30 million in funding led by Threshold Ventures and Slow Ventures.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48849/narrative-raises-30-million-for-ai-powered-compliance-judgement?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-03",
+      "category": "RegTech",
+      "tags": [
+        "narrative",
+        "million",
+        "ai"
+      ]
+    },
+    {
+      "id": "66230949",
+      "title": "Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit",
+      "summary": "Subcontext sent AI assistants to 110 UK protection websites and found only 12 could complete a quote-and-buy journey. The post Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit appeared first on The Fintech Times .",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/most-uk-life-insurance-sites-fail-subcontext-ai-readiness-audit/",
+      "date": "2026-12-03",
+      "category": "Payments",
+      "tags": [
+        "most uk",
+        "life insurance",
+        "sites fail"
+      ]
+    },
+    {
+      "id": "153011715",
+      "title": "Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap",
+      "summary": "The Sharia-compliant platform, anchored in Muscat, Abu Dhabi and Hong Kong, will use the funds to scale AI-native underwriting along the Gulf-Asia The post Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap appeared first on The Fintech Times .",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/mamun-raises-3m-seed-to-bridge-gulf-asia-trade-finance-gap/",
+      "date": "2026-12-03",
+      "category": "InsurTech",
+      "tags": [
+        "mamun raises",
+        "seed",
+        "bridge gulf"
+      ]
+    },
+    {
+      "id": "902248002",
+      "title": "Banks Hold the Data AI Labs Want, and the Upper Hand",
+      "summary": "Frontier artificial intelligence models are built for general use, but making them more effective in specialized industries requires access to proprietary data and expertise. Banks, for example, hold years of lending decisions, fraud investigations and risk assessments that could…",
+      "source": "Pymnts",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/banks-hold-the-data-ai-labs-want-and-the-upper-hand/",
+      "date": "2026-12-03",
+      "category": "Banking",
+      "tags": [
+        "banks hold",
+        "data ai",
+        "labs want"
+      ]
+    },
+    {
+      "id": "525146062",
+      "title": "FIS and Adyen Press Congress on AI Liability and Scam Warnings",
+      "summary": "It was payments day on Capitol Hill Wednesday (Dec. 2). Among the stars of the show: FIS told Congress to look to existing payment rules when an artificial intelligence (AI) agent makes a purchase the customer didn’t authorize. Adyen urged lawmakers to make it easier to stop a pa…",
+      "source": "Pymnts",
+      "url": "https://www.pymnts.com/legal/2026/fis-and-adyen-press-congress-on-ai-liability-and-scam-warnings/",
+      "date": "2026-12-03",
+      "category": "Payments",
+      "tags": [
+        "fis",
+        "adyen press",
+        "congress"
+      ]
+    },
+    {
+      "id": "882245654",
+      "title": "One in six Southeast Asian shoppers now finds products via AI. The rest are waiting for a sale",
+      "summary": "The chatbot has made it into the Southeast Asian shopping basket, but it is not yet at the front of the queue. Some 16 per cent of consumers in the region discovered a new product through an AI assistant in the past three months, according to Milieu Insight s Consumer Outlook Rep…",
+      "source": "e27",
+      "url": "https://e27.co/one-in-six-southeast-asian-shoppers-now-finds-products-via-ai-the-rest-are-waiting-for-a-sale-20261203/",
+      "date": "2026-12-03",
+      "category": "Banking",
+      "tags": [
+        "one",
+        "southeast asian",
+        "ai"
+      ]
+    },
+    {
+      "id": "385807752",
+      "title": "Qualcomm showcases edge AI innovations at Qualcomm AI Program for Innovators 2026 – APAC Demo Day",
+      "summary": "Tokyo — December 3, 2026 — Qualcomm Technologies, Inc. hosted the Qualcomm AI Program for Innovators (QAIPI) 2026 Demo Day in Tokyo, showcasing edge AI innovations developed by 15 startups from Japan, Singapore, and South Korea. The event also featured live demonstrations of AI-p…",
+      "source": "e27",
+      "url": "https://e27.co/qualcomm-showcases-edge-ai-innovations-at-qualcomm-ai-program-for-innovators-2026-apac-demo-day-20261203/",
+      "date": "2026-12-03",
+      "category": "Banking",
+      "tags": [
+        "qualcomm",
+        "ai",
+        "qualcomm ai"
+      ]
+    },
+    {
+      "id": "388618021",
+      "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
+      "summary": "OpenAI is rolling out its dots personal AI agents to ChatGPT Plus users in the UK, with comparison site MoneySuperMarket onboard as its financial services launch partner.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48845/moneysupermarket-brings-financial-services-to-dots-in-chatgpt-for-uk-launch?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-02",
+      "category": "Banking",
+      "tags": [
+        "moneysupermarket",
+        "chatgpt",
+        "uk"
+      ]
+    },
+    {
+      "id": "594865142",
+      "title": "AI minister advises Brits to open second bank account in case of cyber shutdown",
+      "summary": "Brits should consider opening a second bank account to help protect against the risk of artificial intelligence-powered cyber attacks, says the UK's AI minister.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48843/ai-minister-advises-brits-to-open-second-bank-account-in-case-of-cyber-shutdown?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-02",
+      "category": "Banking",
+      "tags": [
+        "ai",
+        "brits",
+        "uk"
+      ]
+    },
+    {
+      "id": "40016045",
+      "title": "Allica Bank revamps app with AI",
+      "summary": "Allica Bank, the digital bank built uniquely for established businesses, has demonstrated how its investment in AI-native engineering is dramatically accelerating the pace at which it can build and improve banking technology, with its latest app and online banking redesign delive…",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111843/allica-bank-revamps-app-with-ai?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-02",
+      "category": "Banking",
+      "tags": [
+        "allica bank",
+        "ai allica",
+        "bank"
+      ]
+    },
+    {
+      "id": "90344801",
+      "title": "PSE’s Chris Jones: Keep AI Agents on the Card Rails",
+      "summary": "PSE Consulting's Chris Jones argues tokenisation, not single-use virtual cards, is the clearer route for AI agents that buy on a consumer's behalf. The post PSE s Chris Jones: Keep AI Agents on the Card Rails appeared first on The Fintech Times .",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/pses-chris-jones-keep-ai-agents-on-the-card-rails/",
+      "date": "2026-12-02",
+      "category": "Payments",
+      "tags": [
+        "pse",
+        "chris jones",
+        "keep ai"
+      ]
+    },
+    {
+      "id": "319265154",
+      "title": "FCA on Agentic AI: The Firm Still Answers for the Agent",
+      "summary": "The FCA says firms stay accountable when AI agents move money. Specialists who responded say that puts identity, audit trails and providers in the spotlight. The post FCA on Agentic AI: The Firm Still Answers for the Agent appeared first on The Fintech Times .",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/fca-on-agentic-ai-the-firm-still-answers-for-the-agent/",
+      "date": "2026-12-02",
+      "category": "Payments",
+      "tags": [
+        "fca",
+        "agentic ai",
+        "the firm"
+      ]
+    },
+    {
+      "id": "218251999",
+      "title": "AI is changing the role of payment providers. Are we thinking big enough?",
+      "summary": "Ecommpay's Willem Wellinghoff argues AI lets payment providers turn transaction data into commercial insight for merchants, if governance keeps pace. The post AI is changing the role of payment providers. Are we thinking big enough? appeared first on The Fintech Times .",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/ai-is-changing-the-role-of-payment-providers-are-we-thinking-big-enough/",
+      "date": "2026-12-02",
+      "category": "Payments",
+      "tags": [
+        "ai",
+        "are",
+        "ecommpay"
+      ]
+    },
+    {
+      "id": "719619006",
+      "title": "Singapore banks should restrict AI tools' access to critical systems as they expand into digital assets, cybersecurity experts said after the $6.3b Binance hack.",
+      "summary": "Singapore banks should restrict AI tools' access to critical systems as they expand into digital assets, cybersecurity experts said after the $6.3b Binance hack.",
+      "source": "Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/information-technology/exclusive/singapore-banks-urged-isolate-ai-digital-asset-systems",
+      "date": "2026-12-02",
+      "category": "Banking",
+      "tags": [
+        "singapore",
+        "ai",
+        "binance"
+      ]
+    },
+    {
+      "id": "936894849",
+      "title": "Majority of banking and capital market CEOs expect an annual earnings growth of 2.5% or more over the next three years, on the back of rising interest rates and AI investment returns, said KPMG.",
+      "summary": "Majority of banking and capital market CEOs expect an annual earnings growth of 2.5% or more over the next three years, on the back of rising interest rates and AI investment returns, said KPMG.",
+      "source": "Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/in-focus/bank-ceos-project-25-annual-earnings-growth-ai-and-rising-rates-kpmg",
+      "date": "2026-12-02",
+      "category": "Banking",
+      "tags": [
+        "majority",
+        "ceos",
+        "ai"
+      ]
+    },
     {
       "id": "386198349",
       "title": "The most impressive AI number this month is also the least checked",
@@ -643,215 +874,6 @@
         "trustly",
         "ai",
         "swedish"
-      ]
-    },
-    {
-      "id": "825638197",
-      "title": "Lloyds publishes guide on scaling AI responsibly",
-      "summary": "Lloyds Banking Group has provided some insight into its approach to rolling out AI in a responsible way, publishing a guide sharing practical lessons from its experience of scaling the technology.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48800/lloyds-publishes-guide-on-scaling-ai-responsibly?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-24",
-      "category": "Banking",
-      "tags": [
-        "lloyds",
-        "ai",
-        "lloyds banking"
-      ]
-    },
-    {
-      "id": "535510756",
-      "title": "PT Bank Danamon Indonesia forms AI partnership with Advance Intelligence Group",
-      "summary": "PT Bank Danamon Indonesia Tbk (“Danamon”, IDX: BDMN), a member of MUFG, a global financial services group, and Advance Intelligence Group (AIGL), an AI-native financial and data platform, have signed a memorandum of understanding (MOU) to launch a strategic AI partnership between…",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111766/pt-bank-danamon-indonesia-forms-ai-partnership-with-advance-intelligence-group?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-24",
-      "category": "Banking",
-      "tags": [
-        "pt bank",
-        "danamon indonesia",
-        "ai"
-      ]
-    },
-    {
-      "id": "206364706",
-      "title": "Singapore’s 2027 hiring script: Fewer pay rises, more AI fluency",
-      "summary": "Singapore s employers have settled on a script for 2027, and it reads less like a hiring spree and more like a sorting exercise. Pay rises will be modest, hiring will be selective, and the bigger cheques will go to those who can prove they know what to do with artificial intellig…",
-      "source": "e27",
-      "url": "https://e27.co/singapores-2027-hiring-script-fewer-pay-rises-more-ai-fluency-20261124/",
-      "date": "2026-11-24",
-      "category": "Banking",
-      "tags": [
-        "singapore",
-        "fewer",
-        "ai"
-      ]
-    },
-    {
-      "id": "99508785",
-      "title": "AI reached Indonesia’s bank call centres, but it never reached the boardroom",
-      "summary": "It is 10pm in Jakarta. A bank director has a risk committee at nine tomorrow and one question she still can t answer: why is our margin below our peers? It is a fair question this year. Indonesian banks net interest margin narrowed to an average of 4.31 per cent in August, accord…",
-      "source": "e27",
-      "url": "https://e27.co/ai-reached-indonesias-bank-call-centres-but-it-never-reached-the-boardroom-20261122/",
-      "date": "2026-11-24",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "indonesia",
-        "it"
-      ]
-    },
-    {
-      "id": "828101600",
-      "title": "Why autonomous AI agents will reshape banking, not break it",
-      "summary": "Author: A finextra community member",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33546/why-autonomous-ai-agents-will-reshape-banking-not-break-it?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-23",
-      "category": "Banking",
-      "tags": [
-        "why",
-        "ai",
-        "author"
-      ]
-    },
-    {
-      "id": "140549672",
-      "title": "AI in banking has changed. The data underneath is now the real limit of 2027",
-      "summary": "Author: A finextra community member",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33544/ai-in-banking-has-changed-the-data-underneath-is-now-the-real-limit-of-2027?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-23",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "author"
-      ]
-    },
-    {
-      "id": "442750009",
-      "title": "Moving Money in an AI World: Are We Adapting to the Hype or Building for What’s Next?",
-      "summary": "Fintechs are looking beyond single products, using AI, stablecoins and integrated financial infrastructure to expand services, streamline operations and support global business growth. The post Moving Money in an AI World: Are We Adapting to the Hype or Building for What s Next? …",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/moving-money-in-an-ai-world-are-we-adapting-to-the-hype-or-building-for-whats-next/",
-      "date": "2026-11-23",
-      "category": "Payments",
-      "tags": [
-        "moving money",
-        "ai world",
-        "are we"
-      ]
-    },
-    {
-      "id": "870773549",
-      "title": "Top 5 Popular AI Ordering System for Manufacturers in Singapore: 2027 Enterprise Guide",
-      "summary": "Selecting an AI Ordering System for Manufacturers in Singapore has become an architecture-level priority for industrial boards, chief operating officers, and finance leaders preparing for 2027. Unlike standalone retail order-capture widgets, an enterprise manufacturing ordering e…",
-      "source": "e27",
-      "url": "https://e27.co/top-5-popular-ai-ordering-system-for-manufacturers-in-singapore-20261123/",
-      "date": "2026-11-23",
-      "category": "Banking",
-      "tags": [
-        "top",
-        "popular ai",
-        "ordering system"
-      ]
-    },
-    {
-      "id": "528343323",
-      "title": "Singapore AI startups are scaling fast. But are they ready for the security risks?",
-      "summary": "As AI shifts from test chatbots to systems that can decide and act, Singapore startups face a challenge. They must build technology that customers can trust. Imagine a Singapore-based AI startup developing an intelligent assistant for financial institutions. The product works bea…",
-      "source": "e27",
-      "url": "https://e27.co/singapore-ai-startups-are-scaling-fast-but-are-they-ready-for-the-security-risks-20261122/",
-      "date": "2026-11-23",
-      "category": "Banking",
-      "tags": [
-        "singapore ai",
-        "but",
-        "as ai"
-      ]
-    },
-    {
-      "id": "315370685",
-      "title": "Banks are moving from AI experiments to AI-run operations: What Southeast Asia can learn from Europe",
-      "summary": "AI is already gaining momentum beyond isolated banking experiments. In 2026, the technology began to be adopted as the foundation for restructuring operational models, redistributing roles among employees, automation systems, and AI agents. The primary driver of this trend is the…",
-      "source": "e27",
-      "url": "https://e27.co/ai-is-becoming-an-integral-part-of-banks-operational-model-20261122/",
-      "date": "2026-11-23",
-      "category": "Banking",
-      "tags": [
-        "banks",
-        "ai",
-        "what southeast"
-      ]
-    },
-    {
-      "id": "459672302",
-      "title": "Fintech skills remain in-demand across both tech and non-tech sectors, with roles at the intersection of artificial intelligence (AI) and financial services being the hardest to fill, said Singapore Fintech Association (SFA) and Page Executive, a global executive search firm.",
-      "summary": "Fintech skills remain in-demand across both tech and non-tech sectors, with roles at the intersection of artificial intelligence (AI) and financial services being the hardest to fill, said Singapore Fintech Association (SFA) and Page Executive, a global executive search firm.",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/banking-technology/in-focus/ai-finance-roles-hardest-fill-junior-staff-feel-pressure",
-      "date": "2026-11-22",
-      "category": "Payments",
-      "tags": [
-        "fintech",
-        "ai",
-        "singapore fintech"
-      ]
-    },
-    {
-      "id": "426866895",
-      "title": "Tech suppliers raise AI server prices up to 45% months after deals are signed",
-      "summary": "Dell, HPE, Lenovo and Supermicro demand more for equipment, with the increased costs hitting trading firms",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f?syn-25a6b1a6=1",
-      "date": "2026-11-22",
-      "category": "Trading",
-      "tags": [
-        "tech",
-        "ai",
-        "dell"
-      ]
-    },
-    {
-      "id": "42050860",
-      "title": "Adyen merchants can offer Klarna in AI agent checkout",
-      "summary": "Klarna (NYSE: KLAR), the everyday finance network, and Adyen (AMS: ADYEN) today announced that shoppers can now pay with Klarna when an AI agent checks out for them through Adyen Agentic.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111751/adyen-merchants-can-offer-klarna-in-ai-agent-checkout?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-20",
-      "category": "Banking",
-      "tags": [
-        "adyen",
-        "klarna",
-        "ai"
-      ]
-    },
-    {
-      "id": "574889934",
-      "title": "Human Judgment and Inclusion Are the Real Drivers of Financial AI",
-      "summary": "Author: A finextra community member",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33530/human-judgment-and-inclusion-are-the-real-drivers-of-financial-ai?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-20",
-      "category": "Banking",
-      "tags": [
-        "human judgment",
-        "inclusion are",
-        "real drivers"
-      ]
-    },
-    {
-      "id": "427972872",
-      "title": "Former Point72 head of proprietary research says AI could turn data into a new asset class for Wall Street",
-      "summary": "A former Point72 executive says AI could reshape Wall Street's data market, turning once-exclusive information into a source of revenue and financing.",
-      "source": "Coindesk",
-      "url": "https://www.coindesk.com/markets/2026/11/20/former-point72-head-of-proprietary-research-says-ai-could-turn-data-into-a-new-asset-class-for-wall-street",
-      "date": "2026-11-20",
-      "category": "Banking",
-      "tags": [
-        "former",
-        "ai",
-        "wall street"
       ]
     }
   ]
