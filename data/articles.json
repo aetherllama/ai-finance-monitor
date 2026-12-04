@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-03T08:49:32Z",
+  "last_updated": "2026-12-04T09:52:43Z",
   "insights": {
     "risks": [
       "Regulatory: Narrative raises $30 Million for AI-powered compliance judgement — review compliance obligations.",
-      "Operational: Banks Hold the Data AI Labs Want, and the Upper Hand — evaluate model governance gaps."
+      "Operational: Wall Street set to open lower after new AI fears spook investors — evaluate model governance gaps."
     ],
     "opportunities": [
       "Payments: Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit — potential infrastructure advantage.",
-      "Banking efficiency: Banks Hold the Data AI Labs Want, and the Upper Hand — cost reduction opportunity.",
+      "Banking efficiency: Wall Street set to open lower after new AI fears spook investors — cost reduction opportunity.",
       "InsurTech: Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap — underwriting modernisation potential."
     ]
   },
@@ -18,7 +18,11 @@
     },
     {
       "topic": "Automation",
-      "count": 4
+      "count": 5
+    },
+    {
+      "topic": "Risk Management",
+      "count": 2
     },
     {
       "topic": "Regulatory AI",
@@ -26,10 +30,6 @@
     },
     {
       "topic": "Credit & Underwriting",
-      "count": 1
-    },
-    {
-      "topic": "Risk Management",
       "count": 1
     },
     {
@@ -42,6 +42,103 @@
     }
   ],
   "articles": [
+    {
+      "id": "155008480",
+      "title": "Wall Street set to open lower after new AI fears spook investors",
+      "summary": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "date": "2026-12-04",
+      "category": "Banking",
+      "tags": [
+        "wall street",
+        "ai",
+        "asian"
+      ]
+    },
+    {
+      "id": "768621036",
+      "title": "Compare the Market introduces agentic finance protocol to set rules for AI shopping",
+      "summary": "Compare the Market today announced their support for AI agents facilitating consumer shopping of financial products, with the release of the Agentic Finance Protocol (AFP). Developed by Compare the Market, the AFP is an open protocol designed to help protect consumers buying regu…",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111852/compare-the-market-introduces-agentic-finance-protocol-to-set-rules-for-ai-shopping?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-03",
+      "category": "Banking",
+      "tags": [
+        "compare",
+        "market",
+        "ai"
+      ]
+    },
+    {
+      "id": "188563518",
+      "title": "AlphaSense secures $700m credit facility",
+      "summary": "AlphaSense, the category-leading AI automation and market intelligence platform, today announced it has closed a $700 million revolving credit facility inclusive of a $200 million IPO accordion.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111856/alphasense-secures-700m-credit-facility?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-03",
+      "category": "Banking",
+      "tags": [
+        "alphasense",
+        "ai",
+        "ipo"
+      ]
+    },
+    {
+      "id": "522693936",
+      "title": "Lumin Digital adds AI agent detection capabilities",
+      "summary": "Lumin Digital, the Compounding Growth Platform for banks and credit unions, today announced that BioCatch AiRE (Agentic AI Risk Essentials) is live for every financial institution using BioCatch on the Lumin platform.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111860/lumin-digital-adds-ai-agent-detection-capabilities?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-03",
+      "category": "Banking",
+      "tags": [
+        "lumin digital",
+        "ai",
+        "compounding growth"
+      ]
+    },
+    {
+      "id": "151578670",
+      "title": "Redwood Bank introduces automated valuations for residential buy-to-let and bridging lending",
+      "summary": "Redwood Bank has introduced automated valuation models (AVMs) for eligible residential investment/buy-to-let and bridging mortgage applications, helping brokers and landlords benefit from a simpler and more efficient lending process.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111861/redwood-bank-introduces-automated-valuations-for-residential-buy-to-let-and-bridging-lending?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-03",
+      "category": "Banking",
+      "tags": [
+        "redwood bank",
+        "avms"
+      ]
+    },
+    {
+      "id": "660071057",
+      "title": "Farther launches AI analyst",
+      "summary": "Intelligent Wealth Management firm Farther Finance Inc. (Farther), overseeing more than $21 billion in client assets[1], today unveiled Sam, embedded intelligence built into Farther’s proprietary Intelligent Wealth Platform.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111862/farther-launches-ai-analyst?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-03",
+      "category": "Banking",
+      "tags": [
+        "farther",
+        "ai",
+        "intelligent wealth"
+      ]
+    },
+    {
+      "id": "748433194",
+      "title": "2027 in Banking: Deadlines, Data and AI on Trial",
+      "summary": "Author: A finextra community member",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33649/2027-in-banking-deadlines-data-and-ai-on-trial?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-03",
+      "category": "Banking",
+      "tags": [
+        "banking",
+        "deadlines",
+        "data"
+      ]
+    },
     {
       "id": "65339702",
       "title": "Narrative raises $30 Million for AI-powered compliance judgement",
@@ -777,103 +874,6 @@
         "openai",
         "ai",
         "in southeast"
-      ]
-    },
-    {
-      "id": "251150601",
-      "title": "Over 400 staff of National Australia Bank (NAB) reportedly received an automated email revealing their employment statuses, according to the Finance Sector Union (FSU).",
-      "summary": "Over 400 staff of National Australia Bank (NAB) reportedly received an automated email revealing their employment statuses, according to the Finance Sector Union (FSU).",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/retail-banking/news/nab-sends-redundancy-email-over-400-staff-mistake-union",
-      "date": "2026-11-25",
-      "category": "Banking",
-      "tags": [
-        "over",
-        "national australia",
-        "bank"
-      ]
-    },
-    {
-      "id": "875225983",
-      "title": "Asian markets lose ground as AI fears return",
-      "summary": "Tech stocks in Tokyo and Seoul suffer after Wall Street’s Jensen Huang bounce fades",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/705eb84c-801d-4a96-b908-e366511e886a?syn-25a6b1a6=1",
-      "date": "2026-11-25",
-      "category": "Banking",
-      "tags": [
-        "asian",
-        "ai",
-        "tech"
-      ]
-    },
-    {
-      "id": "598675493",
-      "title": "Brits wary about letting AI agents make payments for them",
-      "summary": "Brits are increasingly turning to AI to research purchases but scepticism remains when it comes to the checkout, with just 13% saying that they are likely to let an agent make a payment for them in the next year.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48808/brits-wary-about-letting-ai-agents-make-payments-for-them?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-25",
-      "category": "Payments",
-      "tags": [
-        "brits",
-        "ai"
-      ]
-    },
-    {
-      "id": "658560656",
-      "title": "As Meta's Muse arrives in the UK, FCA issues agentic AI warning to tech firms",
-      "summary": "On the day that Meta's Muse launched in the UK, the Financial Conduct Authority has warned technology companies and social media platforms that AI agents offering money-related services could face regulatory scrutiny.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48807/as-metas-muse-arrives-in-the-uk-fca-issues-agentic-ai-warning-to-tech-firms?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-24",
-      "category": "Banking",
-      "tags": [
-        "as meta",
-        "muse",
-        "uk"
-      ]
-    },
-    {
-      "id": "484200611",
-      "title": "Farsight launches AI-powered integration in Capital IQ Pro",
-      "summary": "Farsight, the platform bringing firm-native AI to global financial services firms, today announced that its integration with S&P Capital IQ Pro, the flagship platform from S&P Global Market Intelligence, is now live.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111777/farsight-launches-ai-powered-integration-in-capital-iq-pro?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-24",
-      "category": "Banking",
-      "tags": [
-        "farsight",
-        "ai",
-        "capital iq"
-      ]
-    },
-    {
-      "id": "392476012",
-      "title": "CommerzVentures launches €50m fund for AI fintechs",
-      "summary": "German fintech investor CommerzVentures has launched a €50 million fund that will back early-stage firms working on the intersection of AI and financial services.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48804/commerzventures-launches-50m-fund-for-ai-fintechs?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-24",
-      "category": "Payments",
-      "tags": [
-        "commerzventures",
-        "ai",
-        "german"
-      ]
-    },
-    {
-      "id": "200415081",
-      "title": "Trustly raises $60m from shareholders for AI-powered growth plan",
-      "summary": "Swedish open banking outfit Trustly has raised around $60 million from existing shareholders to accelerate its \"AI-powered growth strategy\" shortly after slashing its workforce by a quarter.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48802/trustly-raises-60m-from-shareholders-for-ai-powered-growth-plan?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-24",
-      "category": "Banking",
-      "tags": [
-        "trustly",
-        "ai",
-        "swedish"
       ]
     }
   ]
