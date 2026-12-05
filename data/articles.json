@@ -1,24 +1,25 @@
 {
-  "last_updated": "2026-12-04T09:52:43Z",
+  "last_updated": "2026-12-05T01:37:51Z",
   "insights": {
     "risks": [
-      "Regulatory: Narrative raises $30 Million for AI-powered compliance judgement — review compliance obligations.",
-      "Operational: Wall Street set to open lower after new AI fears spook investors — evaluate model governance gaps."
+      "Regulatory: Financial Crime Compliance Needs a Better Measure of AI Progress — review compliance obligations.",
+      "Trading risk: Nvidia stock tumbles as new AI concerns spook investors — assess algorithmic exposure.",
+      "Operational: New York regulator seeks details of AI use in financial services — evaluate model governance gaps."
     ],
     "opportunities": [
       "Payments: Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit — potential infrastructure advantage.",
-      "Banking efficiency: Wall Street set to open lower after new AI fears spook investors — cost reduction opportunity.",
+      "Banking efficiency: New York regulator seeks details of AI use in financial services — cost reduction opportunity.",
       "InsurTech: Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap — underwriting modernisation potential."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 9
+      "count": 8
     },
     {
       "topic": "Automation",
-      "count": 5
+      "count": 3
     },
     {
       "topic": "Risk Management",
@@ -42,6 +43,62 @@
     }
   ],
   "articles": [
+    {
+      "id": "780912217",
+      "title": "Nvidia stock tumbles as new AI concerns spook investors",
+      "summary": "Two-year Treasuries rally following weak US payrolls data",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "date": "2026-12-04",
+      "category": "Trading",
+      "tags": [
+        "nvidia",
+        "ai",
+        "two"
+      ]
+    },
+    {
+      "id": "939579034",
+      "title": "New York regulator seeks details of AI use in financial services",
+      "summary": "The New York State Department of Financial Services is asking banks, fintechs and artificial intelligence developers for details on the use and oversight of customer-facing AI deployments.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-04",
+      "category": "Banking",
+      "tags": [
+        "new york",
+        "ai",
+        "the new"
+      ]
+    },
+    {
+      "id": "715412388",
+      "title": "Financial Crime Compliance Needs a Better Measure of AI Progress",
+      "summary": "Author: A finextra community member",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33661/financial-crime-compliance-needs-a-better-measure-of-ai-progress?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-04",
+      "category": "RegTech",
+      "tags": [
+        "financial crime",
+        "compliance needs",
+        "better measure"
+      ]
+    },
+    {
+      "id": "253194598",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a simil…",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "date": "2026-12-04",
+      "category": "Trading",
+      "tags": [
+        "here",
+        "ai",
+        "captain phillips"
+      ]
+    },
     {
       "id": "155008480",
       "title": "Wall Street set to open lower after new AI fears spook investors",
@@ -818,62 +875,6 @@
         "multibank group",
         "vision for",
         "ai powered"
-      ]
-    },
-    {
-      "id": "486023775",
-      "title": "The Benefits of AI in Finance",
-      "summary": "AI is reshaping finance across transactional, analytical and strategic roles, but its value will depend on automating the right tasks while strengthening human judgement, accountability and financial controls. The post The Benefits of AI in Finance appeared first on The Fintech T…",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/the-benefits-of-ai-in-finance/",
-      "date": "2026-11-25",
-      "category": "Payments",
-      "tags": [
-        "the benefits",
-        "ai",
-        "finance ai"
-      ]
-    },
-    {
-      "id": "177067862",
-      "title": "GITEX GLOBAL 2026: Autonomous AI Agents Top Cybersecurity Risk Agenda",
-      "summary": "Cybersecurity innovators at GITEX GLOBAL 2026 warn that governing autonomous AI agents will be a defining enterprise risk in 2027 as AI-enabled attacks surge 89%. The post GITEX GLOBAL 2026: Autonomous AI Agents Top Cybersecurity Risk Agenda appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/gitex-global-2026-autonomous-ai-agents-top-cybersecurity-risk-agenda/",
-      "date": "2026-11-25",
-      "category": "Payments",
-      "tags": [
-        "gitex global",
-        "autonomous ai",
-        "agents top"
-      ]
-    },
-    {
-      "id": "790884802",
-      "title": "Best HRMS for Rostering in Singapore: Compliance, Cost Control, and AI Leverage",
-      "summary": "Why Do Traditional Scheduling Tools Fall Short for Singapore Businesses? Managing shift schedules across retail outlets, logistics hubs, property management estates, hospitality venues, and field-service teams in Singapore requires far more than filling empty calendar blocks. Man…",
-      "source": "e27",
-      "url": "https://e27.co/best-hrms-for-rostering-singapore-chillhris-20261125/",
-      "date": "2026-11-25",
-      "category": "RegTech",
-      "tags": [
-        "best hrms",
-        "rostering",
-        "singapore"
-      ]
-    },
-    {
-      "id": "460814787",
-      "title": "OpenAI made AI mention data free. In Southeast Asia, that changes less than it first appears",
-      "summary": "OpenAI has started giving companies direct data on how often ChatGPT mentions them. On 10 November, it launched Businesses in ChatGPT in beta. Verified companies can claim a profile, correct their information, and see basic numbers on how often they are mentioned, how many people…",
-      "source": "e27",
-      "url": "https://e27.co/openai-made-ai-mention-data-free-in-southeast-asia-that-changes-less-than-it-first-appears-20261123/",
-      "date": "2026-11-25",
-      "category": "InsurTech",
-      "tags": [
-        "openai",
-        "ai",
-        "in southeast"
       ]
     }
   ]
