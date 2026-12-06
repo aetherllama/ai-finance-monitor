@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-06T00:49:28Z",
+  "last_updated": "2026-12-06T16:14:00Z",
   "insights": {
     "risks": [
       "Regulatory: Financial Crime Compliance Needs a Better Measure of AI Progress — review compliance obligations.",
       "Trading risk: Nvidia stock tumbles as new AI concerns spook investors — assess algorithmic exposure.",
-      "Operational: New York regulator seeks details of AI use in financial services — evaluate model governance gaps."
+      "Operational: ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk — evaluate model governance gaps."
     ],
     "opportunities": [
       "Payments: Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit — potential infrastructure advantage.",
-      "Banking efficiency: New York regulator seeks details of AI use in financial services — cost reduction opportunity.",
+      "Banking efficiency: ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk — cost reduction opportunity.",
       "InsurTech: Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap — underwriting modernisation potential."
     ]
   },
@@ -18,12 +18,12 @@
       "count": 8
     },
     {
-      "topic": "Automation",
+      "topic": "Risk Management",
       "count": 3
     },
     {
-      "topic": "Risk Management",
-      "count": 2
+      "topic": "Automation",
+      "count": 3
     },
     {
       "topic": "Regulatory AI",
@@ -43,6 +43,20 @@
     }
   ],
   "articles": [
+    {
+      "id": "831762695",
+      "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "summary": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+      "date": "2026-12-06",
+      "category": "Banking",
+      "tags": [
+        "buying",
+        "bankers",
+        "big tech"
+      ]
+    },
     {
       "id": "780912217",
       "title": "Nvidia stock tumbles as new AI concerns spook investors",
@@ -861,20 +875,6 @@
         "is your",
         "fintech outgrowing",
         "its board"
-      ]
-    },
-    {
-      "id": "142620115",
-      "title": "MultiBank Group’s Vision For AI Powered Finance",
-      "summary": "Naser Taher, founder and chairman of MultiBank Group, discusses the company’s move into interbank trading, digital assets and AI—and its plans to bring financial services together in a super app. The post MultiBank Group’s Vision For AI Powered Finance appeared first on The Finte…",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/multibank-groups-vision-for-ai-powered-finance/",
-      "date": "2026-11-25",
-      "category": "Trading",
-      "tags": [
-        "multibank group",
-        "vision for",
-        "ai powered"
       ]
     }
   ]
