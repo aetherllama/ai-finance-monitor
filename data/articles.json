@@ -1,15 +1,14 @@
 {
-  "last_updated": "2026-12-06T16:14:00Z",
+  "last_updated": "2026-12-07T01:03:34Z",
   "insights": {
     "risks": [
       "Regulatory: Financial Crime Compliance Needs a Better Measure of AI Progress — review compliance obligations.",
       "Trading risk: Nvidia stock tumbles as new AI concerns spook investors — assess algorithmic exposure.",
-      "Operational: ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk — evaluate model governance gaps."
+      "Operational: Banks Grow Weary Over Cost of AI-Powered Threat Protections — evaluate model governance gaps."
     ],
     "opportunities": [
       "Payments: Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit — potential infrastructure advantage.",
-      "Banking efficiency: ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk — cost reduction opportunity.",
-      "InsurTech: Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap — underwriting modernisation potential."
+      "Banking efficiency: Banks Grow Weary Over Cost of AI-Powered Threat Protections — cost reduction opportunity."
     ]
   },
   "trending": [
@@ -43,6 +42,20 @@
     }
   ],
   "articles": [
+    {
+      "id": "218193263",
+      "title": "Banks Grow Weary Over Cost of AI-Powered Threat Protections",
+      "summary": "Banks are growing frustrated with the cost of paying artificial intelligence companies to protect against AI-powered threats. JPMorganChase CEO Jamie Dimon has likened the situation to “buying a fire extinguisher from the arsonists,” the Financial Times (FT) reported Sunday (Dec.…",
+      "source": "Pymnts",
+      "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/",
+      "date": "2026-12-07",
+      "category": "Banking",
+      "tags": [
+        "banks grow",
+        "weary over",
+        "cost"
+      ]
+    },
     {
       "id": "831762695",
       "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
@@ -861,20 +874,6 @@
         "is",
         "ai",
         "author"
-      ]
-    },
-    {
-      "id": "905833806",
-      "title": "Is Your Fintech Outgrowing Its Board? Rethinking What Makes a Good Director",
-      "summary": "Fintech leaders and board search specialists share what directors need to do differently in 2027, from AI oversight to supporting global growth. The post Is Your Fintech Outgrowing Its Board? Rethinking What Makes a Good Director appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/is-your-fintech-outgrowing-its-board-what-makes-a-good-director/",
-      "date": "2026-11-25",
-      "category": "Payments",
-      "tags": [
-        "is your",
-        "fintech outgrowing",
-        "its board"
       ]
     }
   ]
