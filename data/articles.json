@@ -1,32 +1,35 @@
 {
-  "last_updated": "2026-12-07T01:03:34Z",
+  "last_updated": "2026-12-07T20:38:01Z",
   "insights": {
     "risks": [
       "Regulatory: Financial Crime Compliance Needs a Better Measure of AI Progress — review compliance obligations.",
       "Trading risk: Nvidia stock tumbles as new AI concerns spook investors — assess algorithmic exposure.",
-      "Operational: Banks Grow Weary Over Cost of AI-Powered Threat Protections — evaluate model governance gaps."
+      "Operational: Redberry launches insurance for payments AI agents — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Payments: Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit — potential infrastructure advantage.",
-      "Banking efficiency: Banks Grow Weary Over Cost of AI-Powered Threat Protections — cost reduction opportunity."
+      "Banking efficiency: Redberry launches insurance for payments AI agents — cost reduction opportunity."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 8
+      "count": 9
     },
     {
       "topic": "Risk Management",
-      "count": 3
+      "count": 4
     },
     {
       "topic": "Automation",
       "count": 3
     },
     {
+      "topic": "Payments AI",
+      "count": 2
+    },
+    {
       "topic": "Regulatory AI",
-      "count": 1
+      "count": 2
     },
     {
       "topic": "Credit & Underwriting",
@@ -35,13 +38,107 @@
     {
       "topic": "Customer Service AI",
       "count": 1
-    },
-    {
-      "topic": "Payments AI",
-      "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "353117028",
+      "title": "Redberry launches insurance for payments AI agents",
+      "summary": "Redberry, the AI risk specialist insuring AI agents, is launching a liability policy for businesses that let agents act on their behalf, often without human oversight. Each policy is priced on the risk level of the individual agent.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111873/redberry-launches-insurance-for-payments-ai-agents?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-07",
+      "category": "Banking",
+      "tags": [
+        "redberry",
+        "ai",
+        "each"
+      ]
+    },
+    {
+      "id": "124956274",
+      "title": "AlphaSense inks agreement with Deutsche Bank to deliver AI-powered market intelligence",
+      "summary": "AlphaSense, the AI platform redefining market intelligence for the business and financial world, today announced an enterprise agreement with Deutsche Bank to expand access to AlphaSense’s AI market intelligence and research.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111877/alphasense-inks-agreement-with-deutsche-bank-to-deliver-ai-powered-market-intelligence?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-07",
+      "category": "Banking",
+      "tags": [
+        "alphasense",
+        "deutsche bank",
+        "ai"
+      ]
+    },
+    {
+      "id": "840149375",
+      "title": "Algorithms Under Scrutiny: Regulating AI in Finance Across the UK, USA, Austria, and EU",
+      "summary": "Author: A finextra community member",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33677/algorithms-under-scrutiny-regulating-ai-in-finance-across-the-uk-usa-austria-and-eu?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-07",
+      "category": "Banking",
+      "tags": [
+        "algorithms under",
+        "scrutiny",
+        "regulating ai"
+      ]
+    },
+    {
+      "id": "723366103",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear…",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "date": "2026-12-07",
+      "category": "Banking",
+      "tags": [
+        "ai",
+        "this",
+        "the algorithm"
+      ]
+    },
+    {
+      "id": "218639485",
+      "title": "Glia Says Reusable Authentication Will Speed Banking AI Adoption",
+      "summary": "Glia’s banking artificial intelligence (AI) platform now enables banks and credit unions to define their authentication requirements once and then reuse them across multiple AI-enabled workflows, the company said in a Monday (Dec. 7) press release. This new capability, Authentica…",
+      "source": "Pymnts",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/glia-says-reusable-authentication-will-speed-banking-ai-adoption/",
+      "date": "2026-12-07",
+      "category": "Banking",
+      "tags": [
+        "glia says",
+        "reusable authentication",
+        "will speed"
+      ]
+    },
+    {
+      "id": "775369490",
+      "title": "AI Encryption Threats Spark Panic Among Cyber Defenders",
+      "summary": "Recent information about possible AI-related risks to encryption reportedly has companies scrambling to assess their cybersecurity weaknesses. That’s according to a report Monday (Dec. 7) by the Financial Times (FT), which examines the fallout from the National Security Agency’s …",
+      "source": "Pymnts",
+      "url": "https://www.pymnts.com/cybersecurity/2026/ai-encryption-threats-spark-panic-among-cyber-defenders/",
+      "date": "2026-12-07",
+      "category": "Banking",
+      "tags": [
+        "ai encryption",
+        "threats spark",
+        "panic among"
+      ]
+    },
+    {
+      "id": "264308103",
+      "title": "Goldman Sachs Says AI Could Give Small Nations More Influence",
+      "summary": "A Goldman Sachs report argues that countries supplying the technology, capital, energy and customers behind artificial intelligence (AI) could gain influence in the global economy. However, this edge will depend on whether they turn their roles into lasting capabilities, the bank…",
+      "source": "Pymnts",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/goldman-sachs-says-ai-could-give-small-nations-more-influence/",
+      "date": "2026-12-07",
+      "category": "Banking",
+      "tags": [
+        "goldman sachs",
+        "says ai",
+        "could give"
+      ]
+    },
     {
       "id": "218193263",
       "title": "Banks Grow Weary Over Cost of AI-Powered Threat Protections",
@@ -776,104 +873,6 @@
       "tags": [
         "businesses",
         "ai"
-      ]
-    },
-    {
-      "id": "436161468",
-      "title": "Stocks advance in Asia after volatile US trading over AI risks",
-      "summary": "Tech shares decline this month over fears over whether an AI boom can be sustained",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679",
-      "date": "2026-11-26",
-      "category": "Trading",
-      "tags": [
-        "stocks",
-        "asia",
-        "us"
-      ]
-    },
-    {
-      "id": "47703285",
-      "title": "Bank of Korea raises interest rates amid AI chip boom",
-      "summary": "Third quarter-point increase this year takes benchmark rate to 3.25 per cent",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/823af978-e22b-49a4-a2a1-52867a6520fa",
-      "date": "2026-11-26",
-      "category": "Banking",
-      "tags": [
-        "bank",
-        "korea",
-        "ai"
-      ]
-    },
-    {
-      "id": "793081031",
-      "title": "UK reappoints Starling and Lloyds execs as AI champions",
-      "summary": "The UK Government has reappointed Starling Bank's Harriet Rees and Lloyds' Rohit Dhawan as its financial services \"AI champions\".",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48815/uk-reappoints-starling-and-lloyds-execs-as-ai-champions?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-26",
-      "category": "Banking",
-      "tags": [
-        "uk",
-        "starling",
-        "lloyds"
-      ]
-    },
-    {
-      "id": "763100941",
-      "title": "Asian banks face limited direct credit risk from a bursting artificial intelligence (AI) bubble, but falling investment could reduce fee income and weaken borrowers’ ability to repay loans, CreditSights, a Fitch Solutions company, said.",
-      "summary": "Asian banks face limited direct credit risk from a bursting artificial intelligence (AI) bubble, but falling investment could reduce fee income and weaken borrowers’ ability to repay loans, CreditSights, a Fitch Solutions company, said.",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/investment-banking/expert-opinion/can-asian-banks-withstand-bursting-ai-bubble",
-      "date": "2026-11-26",
-      "category": "Banking",
-      "tags": [
-        "asian",
-        "ai",
-        "creditsights"
-      ]
-    },
-    {
-      "id": "291866605",
-      "title": "Zytra AI launches AI governance platform",
-      "summary": "Zytra AI today released FinProof under CC BY 4.0 on HuggingFace — the first publicly available AI safety evaluation benchmark built for banking and financial services.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111788/zytra-ai-launches-ai-governance-platform?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-25",
-      "category": "Banking",
-      "tags": [
-        "zytra ai",
-        "ai",
-        "finproof"
-      ]
-    },
-    {
-      "id": "712723249",
-      "title": "Stafford Building Society adopts AI-powered financial crime checks",
-      "summary": "The Stafford Building Society has gone live with MV Shield, Mutual Vision’s financial crime compliance platform powered by Napier AI, as it looks to make the detection and investigation of financial crime faster and more efficient.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111780/stafford-building-society-adopts-ai-powered-financial-crime-checks?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-25",
-      "category": "RegTech",
-      "tags": [
-        "stafford building",
-        "society",
-        "ai"
-      ]
-    },
-    {
-      "id": "316949769",
-      "title": "Is it time up for humans when it comes to financial modelling in the age of AI?",
-      "summary": "Author: A finextra community member",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33565/is-it-time-up-for-humans-when-it-comes-to-financial-modelling-in-the-age-of-ai?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-25",
-      "category": "Banking",
-      "tags": [
-        "is",
-        "ai",
-        "author"
       ]
     }
   ]
