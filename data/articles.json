@@ -1,13 +1,12 @@
 {
-  "last_updated": "2026-12-07T20:38:01Z",
+  "last_updated": "2026-12-08T19:24:16Z",
   "insights": {
     "risks": [
-      "Regulatory: Financial Crime Compliance Needs a Better Measure of AI Progress — review compliance obligations.",
-      "Trading risk: Nvidia stock tumbles as new AI concerns spook investors — assess algorithmic exposure.",
-      "Operational: Redberry launches insurance for payments AI agents — evaluate model governance gaps."
+      "Operational: OpenAI Foundation to send fellow to financial health non-profit SaverLife — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Banking efficiency: Redberry launches insurance for payments AI agents — cost reduction opportunity."
+      "Payments: Obin raises $28m to scale agentic transformation across financial services — potential infrastructure advantage.",
+      "Banking efficiency: OpenAI Foundation to send fellow to financial health non-profit SaverLife — cost reduction opportunity."
     ]
   },
   "trending": [
@@ -16,12 +15,12 @@
       "count": 9
     },
     {
-      "topic": "Risk Management",
+      "topic": "Automation",
       "count": 4
     },
     {
-      "topic": "Automation",
-      "count": 3
+      "topic": "Risk Management",
+      "count": 4
     },
     {
       "topic": "Payments AI",
@@ -41,6 +40,118 @@
     }
   ],
   "articles": [
+    {
+      "id": "392895483",
+      "title": "OpenAI Foundation to send fellow to financial health non-profit SaverLife",
+      "summary": "SaverLife, a nonprofit working to boost the financial health of people on lower incomes, has been picked to host an OpenAI Foundation Fellow who will provide their artificial intelligence expertise for a two-year stint.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48873/openai-foundation-to-send-fellow-to-financial-health-non-profit-saverlife?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-08",
+      "category": "Banking",
+      "tags": [
+        "openai foundation",
+        "saverlife saverlife",
+        "fellow"
+      ]
+    },
+    {
+      "id": "974109262",
+      "title": "Obin raises $28m to scale agentic transformation across financial services",
+      "summary": "Fintech startup Obin has raised $28 million in Series A funding for its platform that enables financial institutions to deploy AI agents across their organisations.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48872/obin-raises-28m-to-scale-agentic-transformation-across-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-08",
+      "category": "Payments",
+      "tags": [
+        "obin",
+        "fintech",
+        "series"
+      ]
+    },
+    {
+      "id": "546633316",
+      "title": "People’s Pension adopts AI-native research platform ProAllocate",
+      "summary": "People’s Partnership, the provider of People’s Pension¹, has signed a three-year agreement³ with research platform ProAllocate⁴ to strengthen its investment research capabilities.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111894/peoples-pension-adopts-ai-native-research-platform-proallocate?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-08",
+      "category": "Banking",
+      "tags": [
+        "people",
+        "pension",
+        "ai"
+      ]
+    },
+    {
+      "id": "590062011",
+      "title": "Appcharge predicts PSP fragmentation and AI fraud surge in 2027",
+      "summary": "Appcharge predicts PSP fragmentation and AI fraud surge in 2027 ai_editor Tue, 8 Dec 2026 - 06:19",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/payments/appcharge-predicts-psp-fragmentation-and-ai-fraud-surge-2027",
+      "date": "2026-12-08",
+      "category": "Banking",
+      "tags": [
+        "appcharge",
+        "psp",
+        "ai"
+      ]
+    },
+    {
+      "id": "83851361",
+      "title": "AI could speed up financial exclusion, warn UK lending leaders",
+      "summary": "AI could speed up financial exclusion, warn UK lending leaders ai_editor Tue, 8 Dec 2026 - 06:19",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/lending/ai-could-speed-financial-exclusion-warn-uk-lending-leaders",
+      "date": "2026-12-08",
+      "category": "Banking",
+      "tags": [
+        "ai",
+        "uk",
+        "tue"
+      ]
+    },
+    {
+      "id": "318217939",
+      "title": "California Scrutinizes Bank Terms That Put AI Agent Losses on Customers",
+      "summary": "California is examining whether major U.S. banks are unfairly shifting liability for losses to customers who let artificial intelligence agents access their accounts. The scrutiny puts a practical question before banks and regulators as automated tools move from tracking spending…",
+      "source": "Pymnts",
+      "url": "https://www.pymnts.com/legal/2026/california-scrutinizes-bank-terms-that-put-ai-agent-losses-on-customers/",
+      "date": "2026-12-08",
+      "category": "Banking",
+      "tags": [
+        "california scrutinizes",
+        "bank terms",
+        "that put"
+      ]
+    },
+    {
+      "id": "58018737",
+      "title": "ASEAN’s AI boom meets its first speed bump as Maybank sees growth easing in 2027",
+      "summary": "For two years, Southeast Asia s growth story has had a simple plot. American hyperscalers pour money into server halls, chips move through Malaysian and Singaporean ports, and the GDP figures take care of themselves. Maybank Investment Bank s 2027 outlook suggests the plot is get…",
+      "source": "e27",
+      "url": "https://e27.co/aseans-ai-boom-meets-its-first-speed-bump-as-maybank-sees-growth-easing-in-2027-20261208/",
+      "date": "2026-12-08",
+      "category": "Banking",
+      "tags": [
+        "asean",
+        "ai",
+        "maybank"
+      ]
+    },
+    {
+      "id": "301633045",
+      "title": "Why the next wave of AI video starts with building the set?",
+      "summary": "Most AI video is still done up frame by frame. Grounding it in a 3D world could finally make it reliable enough for brands, tourism and Southeast Asia s creative studios. Recently, one of our long-term collaborators showed me his phone, and a tiny Singapore came to life on it. Fa…",
+      "source": "e27",
+      "url": "https://e27.co/why-the-next-wave-of-ai-video-starts-with-building-the-set-20261202/",
+      "date": "2026-12-08",
+      "category": "Banking",
+      "tags": [
+        "why",
+        "ai",
+        "most ai"
+      ]
+    },
     {
       "id": "353117028",
       "title": "Redberry launches insurance for payments AI agents",
@@ -764,115 +875,6 @@
         "choosing",
         "best erp",
         "software"
-      ]
-    },
-    {
-      "id": "495776599",
-      "title": "Andrew Bailey says unreleased AI models have raised encryption concerns",
-      "summary": "Breakthroughs in mathematics have stoked fears that data across financial systems is under threat",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1",
-      "date": "2026-11-26",
-      "category": "Banking",
-      "tags": [
-        "andrew bailey",
-        "ai",
-        "breakthroughs"
-      ]
-    },
-    {
-      "id": "469192062",
-      "title": "BofE says firms need to invest to keep pace with AI threat",
-      "summary": "Financial services firms need to make significant investments to take on the growing scale and sophistication of cyber threats in the era of AI while also ensuring that their own deployment of frontier models is undertaken safely, the Bank of England has warned.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48822/bofe-says-firms-need-to-invest-to-keep-pace-with-ai-threat?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-26",
-      "category": "Banking",
-      "tags": [
-        "bofe",
-        "ai",
-        "financial"
-      ]
-    },
-    {
-      "id": "314281883",
-      "title": "Salt Edge and Neumetria offer AI agents and lenders a current, cross-bank view of customers",
-      "summary": "Neumetria, a behavioural understanding layer for financial platforms and AI agents, has partnered with Salt Edge, a leading open banking solutions provider, to serve clients in Europe and North America.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111796/salt-edge-and-neumetria-offer-ai-agents-and-lenders-a-current-cross-bank-view-of-customers?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-26",
-      "category": "Banking",
-      "tags": [
-        "salt edge",
-        "neumetria",
-        "ai"
-      ]
-    },
-    {
-      "id": "614815009",
-      "title": "AI Attackers Don’t Wait for the Annual Pentest. Nor can Banks",
-      "summary": "Aikido Security's Selim Decamps argues banks facing AI-driven attackers must move from annual pentests to continuous AI testing inside their own data centres. The post AI Attackers Don t Wait for the Annual Pentest. Nor can Banks appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/ai-attackers-dont-wait-for-the-annual-pentest-nor-can-banks/",
-      "date": "2026-11-26",
-      "category": "Payments",
-      "tags": [
-        "ai attackers",
-        "don",
-        "wait"
-      ]
-    },
-    {
-      "id": "305641991",
-      "title": "Mashreq Puts NEO BIZ and its Fintech Partnerships on Show at Expand North Star 2026",
-      "summary": "The UAE bank heads to Expand North Star intent on hearing where founders still hit friction, and on showing how its business banking, AI work and partner network are built to remove it. The post Mashreq Puts NEO BIZ and its Fintech Partnerships on Show at Expand North Star 2026 a…",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/mashreq-puts-neo-biz-and-its-fintech-partnerships-on-show-at-expand-north-star-2026/",
-      "date": "2026-11-26",
-      "category": "Banking",
-      "tags": [
-        "mashreq puts",
-        "neo biz",
-        "fintech partnerships"
-      ]
-    },
-    {
-      "id": "491948052",
-      "title": "Why Chillaccount Leads AI Accounting Software for Import and Export Business in Malaysia",
-      "summary": "Meeting Malaysia e-Invoicing Mandates Across Cross-Border Trade Malaysian importers and exporters face strict compliance demands under the Inland Revenue Board of Malaysia (LHDN) MyInvois framework, where both domestic and cross-border transactions require real-time digital valid…",
-      "source": "e27",
-      "url": "https://e27.co/ai-accounting-software-import-export-malaysia-chillaccount-20261126/",
-      "date": "2026-11-26",
-      "category": "RegTech",
-      "tags": [
-        "why chillaccount",
-        "leads ai",
-        "accounting software"
-      ]
-    },
-    {
-      "id": "548149050",
-      "title": "The bank targets 900 million in projected AI value by 2030.",
-      "summary": "The bank targets 900 million in projected AI value by 2030.",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/videos/uob-shifts-ai-focus-adoption-returns",
-      "date": "2026-11-26",
-      "category": "Banking",
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "654622960",
-      "title": "Businesses already use five to six platforms on average, raising the need for integrated payment systems and stronger controls over AI agents.",
-      "summary": "Businesses already use five to six platforms on average, raising the need for integrated payment systems and stronger controls over AI agents.",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/videos/mastercard-targets-sme-platform-complexity-ai-expands",
-      "date": "2026-11-26",
-      "category": "Payments",
-      "tags": [
-        "businesses",
-        "ai"
       ]
     }
   ]
