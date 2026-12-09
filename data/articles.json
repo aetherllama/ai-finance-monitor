@@ -1,22 +1,19 @@
 {
-  "last_updated": "2026-12-08T19:24:16Z",
+  "last_updated": "2026-12-09T22:12:40Z",
   "insights": {
     "risks": [
-      "Operational: OpenAI Foundation to send fellow to financial health non-profit SaverLife — evaluate model governance gaps."
+      "Trading risk: LSEG invests in AI investment research engine Reflexivity — assess algorithmic exposure.",
+      "Operational: Apollo chief warns Nvidia turmoil could undermine AI investment boom — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Payments: Obin raises $28m to scale agentic transformation across financial services — potential infrastructure advantage.",
-      "Banking efficiency: OpenAI Foundation to send fellow to financial health non-profit SaverLife — cost reduction opportunity."
+      "Payments: Mollie builds AI model that detects 27% more payment fraud — potential infrastructure advantage.",
+      "Banking efficiency: Apollo chief warns Nvidia turmoil could undermine AI investment boom — cost reduction opportunity."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 9
-    },
-    {
-      "topic": "Automation",
-      "count": 4
+      "count": 10
     },
     {
       "topic": "Risk Management",
@@ -24,11 +21,23 @@
     },
     {
       "topic": "Payments AI",
-      "count": 2
+      "count": 3
+    },
+    {
+      "topic": "Automation",
+      "count": 3
     },
     {
       "topic": "Regulatory AI",
       "count": 2
+    },
+    {
+      "topic": "Fraud Detection",
+      "count": 1
+    },
+    {
+      "topic": "Stablecoin AI",
+      "count": 1
     },
     {
       "topic": "Credit & Underwriting",
@@ -40,6 +49,174 @@
     }
   ],
   "articles": [
+    {
+      "id": "801724454",
+      "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+      "summary": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+      "date": "2026-12-09",
+      "category": "Banking",
+      "tags": [
+        "apollo",
+        "nvidia",
+        "ai"
+      ]
+    },
+    {
+      "id": "653785012",
+      "title": "LSEG invests in AI investment research engine Reflexivity",
+      "summary": "The London Stock Exchange Group is doubling down on its relationship with Reflexivity, leading a $52 million Series C funding round for the AI investment research engine for institutional investors.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48877/lseg-invests-in-ai-investment-research-engine-reflexivity?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-09",
+      "category": "Trading",
+      "tags": [
+        "lseg",
+        "ai",
+        "reflexivity the"
+      ]
+    },
+    {
+      "id": "230738694",
+      "title": "Mollie builds AI model that detects 27% more payment fraud",
+      "summary": "European fintech Mollie has teamed up with Nvidia to develop a proprietary foundation AI model that it claims delivers a 27% increase in card fraud detection.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48876/mollie-builds-ai-model-that-detects-27-more-payment-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-09",
+      "category": "Payments",
+      "tags": [
+        "mollie",
+        "ai",
+        "european"
+      ]
+    },
+    {
+      "id": "301215301",
+      "title": "Branch appoints Josh Cutler chief AI officer",
+      "summary": "Branch, the leading provider of embedded financial services for workforces, today announced the appointment of Josh Cutler as its first Chief AI Officer.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111914/branch-appoints-josh-cutler-chief-ai-officer?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-09",
+      "category": "Banking",
+      "tags": [
+        "branch",
+        "josh cutler",
+        "ai"
+      ]
+    },
+    {
+      "id": "642911286",
+      "title": "Q2 taps AI to streamline payment disputes and fraud investigations",
+      "summary": "Q2 Holdings, Inc. (NYSE:QTWO), a leading provider of digital transformation solutions for financial services, today announced Resolution Insights, a new intelligent capability for Centrix Dispute Tracking System (DTS) that helps banks, credit unions and fintechs resolve disputes …",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111915/q2-taps-ai-to-streamline-payment-disputes-and-fraud-investigations?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-09",
+      "category": "Payments",
+      "tags": [
+        "ai",
+        "holdings",
+        "inc"
+      ]
+    },
+    {
+      "id": "87531672",
+      "title": "Jack Henry introduces AI-assisted SAR narratives in Financial Crimes Defender",
+      "summary": "Jack Henry (Nasdaq: JKHY) announced today the introduction of AI-assisted Suspicious Activity Report (SAR) narratives in Jack Henry Financial Crimes Defender, helping banks and credit unions reduce the manual work involved in preparing SARs while keeping financial crimes professi…",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111919/jack-henry-introduces-ai-assisted-sar-narratives-in-financial-crimes-defender?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-09",
+      "category": "Banking",
+      "tags": [
+        "jack henry",
+        "ai",
+        "sar"
+      ]
+    },
+    {
+      "id": "932534073",
+      "title": "Agentic AI, Rising Fraud and the Next Banking Regulatory Battle: Who Controls the Money?",
+      "summary": "Author: A finextra community member",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33713/agentic-ai-rising-fraud-and-the-next-banking-regulatory-battle-who-controls-the-money?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-09",
+      "category": "Banking",
+      "tags": [
+        "agentic ai",
+        "rising fraud",
+        "next banking"
+      ]
+    },
+    {
+      "id": "607517363",
+      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
+      "summary": "Wall Street's push toward nonstop trading, corporate cash management and AI payments could drive stablecoin use in 2027, executives of Circle, BlackRock, Google Cloud, B2C2 and JPMorgan Asset Management say.",
+      "source": "Coindesk",
+      "url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
+      "date": "2026-12-09",
+      "category": "Trading",
+      "tags": [
+        "stablecoins",
+        "wall street",
+        "ai"
+      ]
+    },
+    {
+      "id": "42732103",
+      "title": "50 milliseconds from Dubai: What the UAE’s sovereign AI push means for Singapore",
+      "summary": "More than 400 government entities are taking part in GITEX GLOBAL this year, and many share the same question: how much of the AI they depend on should a country own? For the leaders speaking at the event in Dubai this week, the answer is less about owning every layer and more ab…",
+      "source": "e27",
+      "url": "https://e27.co/50-milliseconds-from-dubai-what-the-uaes-sovereign-ai-push-means-for-singapore-20261209/",
+      "date": "2026-12-09",
+      "category": "Banking",
+      "tags": [
+        "dubai",
+        "what",
+        "uae"
+      ]
+    },
+    {
+      "id": "924033208",
+      "title": "Will the AI companies Amazonise the software and services industries?",
+      "summary": "AI companies are turning their subscriptions into competitors for software and services that people currently buy separately. OpenAI has added health and personal finance services to its ChatGPT assistant, while Meta promises more business services. Their ambition is to make the …",
+      "source": "e27",
+      "url": "https://e27.co/will-the-ai-companies-amazonise-the-software-and-services-industries-20261202/",
+      "date": "2026-12-09",
+      "category": "Banking",
+      "tags": [
+        "will",
+        "ai",
+        "amazonise"
+      ]
+    },
+    {
+      "id": "415672063",
+      "title": "Data sovereignty and ethical concerns top banks’ AI adoption challenges, with 58% of banking CEOs citing each as a key hurdle, according to KPMG.",
+      "summary": "Data sovereignty and ethical concerns top banks’ AI adoption challenges, with 58% of banking CEOs citing each as a key hurdle, according to KPMG.",
+      "source": "Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/in-focus/over-half-banking-ceos-flag-data-sovereignty-and-ai-ethics-kpmg",
+      "date": "2026-12-09",
+      "category": "Banking",
+      "tags": [
+        "data",
+        "ai",
+        "ceos"
+      ]
+    },
+    {
+      "id": "853933054",
+      "title": "High net worth individuals (HNWIs) in Hong Kong and China have identified an Asian triangle of wealth potential and use artificial intelligence (AI) for investing, according to a study by the Bank of East Asia and research platform Hurun Report.",
+      "summary": "High net worth individuals (HNWIs) in Hong Kong and China have identified an Asian triangle of wealth potential and use artificial intelligence (AI) for investing, according to a study by the Bank of East Asia and research platform Hurun Report.",
+      "source": "Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/wealth-management/in-focus/nearly-all-hong-kong-hnwis-use-ai-invest-study",
+      "date": "2026-12-08",
+      "category": "Banking",
+      "tags": [
+        "high",
+        "hnwis",
+        "hong kong"
+      ]
+    },
     {
       "id": "392895483",
       "title": "OpenAI Foundation to send fellow to financial health non-profit SaverLife",
@@ -709,172 +886,6 @@
         "saturn",
         "ai",
         "uk"
-      ]
-    },
-    {
-      "id": "280613772",
-      "title": "GITEX GLOBAL 2026 Maps Sovereign Data and AI Infrastructure Shifts",
-      "summary": "GITEX GLOBAL 2026 will spotlight the infrastructure powering the AI economy, with major cloud and data providers showcasing advances in AI sovereignty, governed data, data centres and high-speed networks. The post GITEX GLOBAL 2026 Maps Sovereign Data and AI Infrastructure Shifts…",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/gitex-global-2026-maps-sovereign-data-and-ai-infrastructure-shifts/",
-      "date": "2026-12-01",
-      "category": "Payments",
-      "tags": [
-        "gitex global",
-        "maps sovereign",
-        "data"
-      ]
-    },
-    {
-      "id": "288398068",
-      "title": "The littlest companies could have the biggest AI profits",
-      "summary": "A 133-year-old Singaporean soy sauce company is proof that the lowest-tech and smallest businesses might have the biggest opportunities to use AI to generate profits, relative to their enterprise size. Both Singapore and Malaysia are renowned as high-tech manufacturing economies,…",
-      "source": "e27",
-      "url": "https://e27.co/the-littlest-companies-could-have-the-biggest-ai-profits-20261129/",
-      "date": "2026-12-01",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "singaporean",
-        "both singapore"
-      ]
-    },
-    {
-      "id": "543318947",
-      "title": "Expect global banking regulations to focus on emerging AI risks, private credit, and digital assets in 2027, said Fitch Ratings.",
-      "summary": "Expect global banking regulations to focus on emerging AI risks, private credit, and digital assets in 2027, said Fitch Ratings.",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/banking-technology/in-focus/banking-regulators-target-ai-risks-and-private-credit-in-2027",
-      "date": "2026-12-01",
-      "category": "Banking",
-      "tags": [
-        "expect",
-        "ai",
-        "fitch ratings"
-      ]
-    },
-    {
-      "id": "580445685",
-      "title": "PT Bank DBS Indonesia is automating routine work whilst retraining employees for roles requiring data analysis, risk management, and decision-making, as artificial intelligence (AI) changes the skills the bank needs.",
-      "summary": "PT Bank DBS Indonesia is automating routine work whilst retraining employees for roles requiring data analysis, risk management, and decision-making, as artificial intelligence (AI) changes the skills the bank needs.",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/exclusive/dbs-indonesia-retrains-staff-ai-automates-routine-work",
-      "date": "2026-12-01",
-      "category": "Banking",
-      "tags": [
-        "pt bank",
-        "dbs indonesia",
-        "ai"
-      ]
-    },
-    {
-      "id": "256728216",
-      "title": "The US financial system needs updating for the AI revolution",
-      "summary": "It is increasingly clear that we need to devise new checks and balances to provide safety while protecting innovation",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
-      "date": "2026-11-30",
-      "category": "Banking",
-      "tags": [
-        "the us",
-        "ai",
-        "it"
-      ]
-    },
-    {
-      "id": "65686165",
-      "title": "AI investment startup Supertake raises $20m",
-      "summary": "Supertake, an investing startup that uses AI to turn users' 'takes' into portfolios, has raised $20 million in a seed funding round.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48832/ai-investment-startup-supertake-raises-20m?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-30",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "supertake"
-      ]
-    },
-    {
-      "id": "479429614",
-      "title": "News & Views Podcast: MultiBank Group’s Vision For AI Powered Finance",
-      "summary": "Naser Tahir of MultiBank Group discusses AI, digital assets and interbank trading—and his vision for a unified financial app. The post News Views Podcast: MultiBank Group’s Vision For AI Powered Finance appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/news-views-podcast-multibank-groups-vision-for-ai-powered-finance/",
-      "date": "2026-11-30",
-      "category": "Trading",
-      "tags": [
-        "news",
-        "views podcast",
-        "multibank group"
-      ]
-    },
-    {
-      "id": "24809087",
-      "title": "The rise of the AI-enabled SME: Rethinking growth, people and the economics of scale",
-      "summary": "Singapore, Hong Kong and London may sit in different parts of the world, but businesses in these cities face a familiar equation: business moves fast, talent is expensive, and growth can get heavy very quickly. Sometimes the top line grows while the bottom line groans More custom…",
-      "source": "e27",
-      "url": "https://e27.co/the-rise-of-the-ai-enabled-sme-rethinking-growth-people-and-the-economics-of-scale-20261129/",
-      "date": "2026-11-30",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "sme",
-        "rethinking"
-      ]
-    },
-    {
-      "id": "354982197",
-      "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
-      "summary": "A survey of 1,027 UK banking customers finds 83% want FCA oversight of AI, while 40% think banks are adopting it too quickly. The post UK Banking Customers Want FCA Oversight of AI, Research Finds appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/uk-banking-customers-want-fca-oversight-of-ai-research-finds/",
-      "date": "2026-11-29",
-      "category": "Payments",
-      "tags": [
-        "uk banking",
-        "customers want",
-        "fca oversight"
-      ]
-    },
-    {
-      "id": "302027760",
-      "title": "Can AI crack encryption?",
-      "summary": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-      "date": "2026-11-27",
-      "category": "Banking",
-      "tags": [
-        "can ai",
-        "new"
-      ]
-    },
-    {
-      "id": "569388356",
-      "title": "Truelayer and Papa John’s transact AI-powered agentic Pay by Bank payment",
-      "summary": "Truelayer, with Lloyds Bank, yesterday completed an agentic Pay by Bank transaction at Papa John’s in the UK.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48825/truelayer-and-papa-johns-transact-ai-powered-agentic-pay-by-bank-payment?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-11-27",
-      "category": "Banking",
-      "tags": [
-        "truelayer",
-        "papa john",
-        "ai"
-      ]
-    },
-    {
-      "id": "431183681",
-      "title": "Choosing the Best ERP Software for Enterprise AI Deployment in Singapore’s Engineering Industry",
-      "summary": "Why Do Engineering Enterprises in Singapore Demand Proven AI Architecture Over Startup Experiments? Engineering contractors, precision equipment builders, and mechanical and electrical specialists in Singapore operate under tight tender margins, strict statutory milestones, and c…",
-      "source": "e27",
-      "url": "https://e27.co/erp-software-enterprise-ai-deployment-engineering-industry-singapore-20261126/",
-      "date": "2026-11-27",
-      "category": "Banking",
-      "tags": [
-        "choosing",
-        "best erp",
-        "software"
       ]
     }
   ]
