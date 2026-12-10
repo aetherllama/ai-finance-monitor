@@ -1,35 +1,44 @@
 {
-  "last_updated": "2026-12-09T22:12:40Z",
+  "last_updated": "2026-12-10T23:52:49Z",
   "insights": {
     "risks": [
+      "Regulatory: AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says — review compliance obligations.",
       "Trading risk: LSEG invests in AI investment research engine Reflexivity — assess algorithmic exposure.",
-      "Operational: Apollo chief warns Nvidia turmoil could undermine AI investment boom — evaluate model governance gaps."
+      "Operational: JPMorgan creates AI lab to develop foundation models for financial markets — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Payments: Mollie builds AI model that detects 27% more payment fraud — potential infrastructure advantage.",
-      "Banking efficiency: Apollo chief warns Nvidia turmoil could undermine AI investment boom — cost reduction opportunity."
+      "Payments: Karta raises $50m to bring US credit cards to affluent foreigners — potential infrastructure advantage.",
+      "Banking efficiency: JPMorgan creates AI lab to develop foundation models for financial markets — cost reduction opportunity."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 10
+      "count": 11
     },
     {
       "topic": "Risk Management",
       "count": 4
     },
     {
-      "topic": "Payments AI",
-      "count": 3
-    },
-    {
       "topic": "Automation",
       "count": 3
     },
     {
+      "topic": "Payments AI",
+      "count": 2
+    },
+    {
       "topic": "Regulatory AI",
       "count": 2
+    },
+    {
+      "topic": "Predictive Analytics",
+      "count": 1
+    },
+    {
+      "topic": "Large Language Models",
+      "count": 1
     },
     {
       "topic": "Fraud Detection",
@@ -42,13 +51,120 @@
     {
       "topic": "Credit & Underwriting",
       "count": 1
-    },
-    {
-      "topic": "Customer Service AI",
-      "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "727153545",
+      "title": "JPMorgan creates AI lab to develop foundation models for financial markets",
+      "summary": "JPMorgan Chase is setting up an AI Market Lab that will build foundation models designed to find predictive patterns across asset classes.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-10",
+      "category": "Banking",
+      "tags": [
+        "jpmorgan",
+        "ai",
+        "jpmorgan chase"
+      ]
+    },
+    {
+      "id": "372618866",
+      "title": "Karta raises $50m to bring US credit cards to affluent foreigners",
+      "summary": "Karta, a fintech that offers affluent international clients a US -issued credit card and \"AI concierge\", has raised $50 million in Series B funding.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48881/karta-raises-50m-to-bring-us-credit-cards-to-affluent-foreigners?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-10",
+      "category": "Payments",
+      "tags": [
+        "karta",
+        "us",
+        "ai"
+      ]
+    },
+    {
+      "id": "627103131",
+      "title": "TD Bank names Jason Cowles chief AI officer",
+      "summary": "TD Bank Group (\"TD\" or the \"Bank\") today announced the appointment of Jason Cowles as Chief AI Officer, effective January 4, 2027. In this role, Jason will lead TD's enterprise AI strategy and further accelerate the responsible adoption of AI across the Bank.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111936/td-bank-names-jason-cowles-chief-ai-officer?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-10",
+      "category": "Banking",
+      "tags": [
+        "td bank",
+        "jason cowles",
+        "ai"
+      ]
+    },
+    {
+      "id": "738454",
+      "title": "Databricks launches  Genie for Financial Services",
+      "summary": "Databricks, the Data and AI company, today launched Genie for Financial Services, the first offering in Genie for Industries, built for the core workflows behind trillions of dollars in business decisions at banks, insurers and capital markets firms.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111937/databricks-launches--genie-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-10",
+      "category": "Banking",
+      "tags": [
+        "databricks",
+        "genie",
+        "financial services"
+      ]
+    },
+    {
+      "id": "913747416",
+      "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
+      "summary": "The Financial Stability Oversight Council's annual report continued its criticism of regulatory overreach and also encouraged a wider embrace of AI.",
+      "source": "Coindesk",
+      "url": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
+      "date": "2026-12-10",
+      "category": "Banking",
+      "tags": [
+        "bessent",
+        "ai",
+        "the financial"
+      ]
+    },
+    {
+      "id": "585448613",
+      "title": "From Cantonese to the rest of Asia: Votee AI takes its language playbook to Southeast Asia",
+      "summary": "Hong Kong-based enterprise AI firm Votee AI has signed a memorandum of understanding (MoU) with AI Singapore (AISG) to explore building large language models (LLMs) for Southeast Asian languages. The deal pairs a startup best known for its Cantonese AI work with the state-backed …",
+      "source": "e27",
+      "url": "https://e27.co/from-cantonese-to-the-rest-of-asia-votee-ai-takes-its-language-playbook-to-southeast-asia-20261210/",
+      "date": "2026-12-10",
+      "category": "Banking",
+      "tags": [
+        "from cantonese",
+        "asia",
+        "votee ai"
+      ]
+    },
+    {
+      "id": "522316654",
+      "title": "Banks and payment networks are tightening controls on AI-driven transactions, prioritising accountability, human oversight and safeguards as agentic commerce expands.",
+      "summary": "Banks and payment networks are tightening controls on AI-driven transactions, prioritising accountability, human oversight and safeguards as agentic commerce expands.",
+      "source": "Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/exclusive/banks-keep-ai-short-financial-leash",
+      "date": "2026-12-10",
+      "category": "Payments",
+      "tags": [
+        "banks",
+        "ai"
+      ]
+    },
+    {
+      "id": "475433633",
+      "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
+      "summary": "CISA Chief Counsel Spencer Fisher urged companies to get to work and to communicate with each other as they moved to make their networks more resilient.",
+      "source": "Coindesk",
+      "url": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
+      "date": "2026-12-09",
+      "category": "RegTech",
+      "tags": [
+        "ai",
+        "pqc",
+        "cisa"
+      ]
+    },
     {
       "id": "801724454",
       "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
@@ -774,118 +890,6 @@
         "fca",
         "agentic ai",
         "the firm"
-      ]
-    },
-    {
-      "id": "218251999",
-      "title": "AI is changing the role of payment providers. Are we thinking big enough?",
-      "summary": "Ecommpay's Willem Wellinghoff argues AI lets payment providers turn transaction data into commercial insight for merchants, if governance keeps pace. The post AI is changing the role of payment providers. Are we thinking big enough? appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/ai-is-changing-the-role-of-payment-providers-are-we-thinking-big-enough/",
-      "date": "2026-12-02",
-      "category": "Payments",
-      "tags": [
-        "ai",
-        "are",
-        "ecommpay"
-      ]
-    },
-    {
-      "id": "719619006",
-      "title": "Singapore banks should restrict AI tools' access to critical systems as they expand into digital assets, cybersecurity experts said after the $6.3b Binance hack.",
-      "summary": "Singapore banks should restrict AI tools' access to critical systems as they expand into digital assets, cybersecurity experts said after the $6.3b Binance hack.",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/information-technology/exclusive/singapore-banks-urged-isolate-ai-digital-asset-systems",
-      "date": "2026-12-02",
-      "category": "Banking",
-      "tags": [
-        "singapore",
-        "ai",
-        "binance"
-      ]
-    },
-    {
-      "id": "936894849",
-      "title": "Majority of banking and capital market CEOs expect an annual earnings growth of 2.5% or more over the next three years, on the back of rising interest rates and AI investment returns, said KPMG.",
-      "summary": "Majority of banking and capital market CEOs expect an annual earnings growth of 2.5% or more over the next three years, on the back of rising interest rates and AI investment returns, said KPMG.",
-      "source": "Asian Banking & Finance",
-      "url": "https://asianbankingandfinance.net/in-focus/bank-ceos-project-25-annual-earnings-growth-ai-and-rising-rates-kpmg",
-      "date": "2026-12-02",
-      "category": "Banking",
-      "tags": [
-        "majority",
-        "ceos",
-        "ai"
-      ]
-    },
-    {
-      "id": "386198349",
-      "title": "The most impressive AI number this month is also the least checked",
-      "summary": "On 17 September, Singapore s trade data produced a number that travelled fast: non-oil domestic exports (NODX) rose 46.2 per cent year-on-year in August, driven by a 131.8 per cent surge in electronics shipments. Personal computers were up 237.9 per cent. Integrated circuits rose…",
-      "source": "e27",
-      "url": "https://e27.co/the-most-impressive-ai-number-this-month-is-also-the-least-checked-20261201/",
-      "date": "2026-12-02",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "on",
-        "september"
-      ]
-    },
-    {
-      "id": "984862076",
-      "title": "Veridox raises $6.5m to help insurers take on AI fraud",
-      "summary": "UK startup Veridox has raised $6.5 million in seed funding for its AI platform that helps organisations such as banks and insurers detect fraud and investigate suspicious evidence.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48842/veridox-raises-65m-to-help-insurers-take-on-ai-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-01",
-      "category": "Banking",
-      "tags": [
-        "veridox",
-        "ai",
-        "uk"
-      ]
-    },
-    {
-      "id": "721637584",
-      "title": "AWS launches specialised AI for financial services",
-      "summary": "Amazon Web Services has launched a financial services industry catalogue for its Quick AI workspace, providing users with pre-built plugins, agents, skills, and connectors to domain-specific data providers.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-01",
-      "category": "Banking",
-      "tags": [
-        "aws",
-        "ai",
-        "amazon web"
-      ]
-    },
-    {
-      "id": "266371285",
-      "title": "Finalytics.ai scores AmeriCU Credit Union deal",
-      "summary": "Finalytics.ai, the AI personalization and decisioning platform for credit unions and community banks, today announced that AmeriCU Credit Union, one of New York’s largest credit unions, has selected Finalytics to personalize its digital experience in real time.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111820/finalyticsai-scores-americu-credit-union-deal?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-01",
-      "category": "Banking",
-      "tags": [
-        "finalytics",
-        "americu credit",
-        "union"
-      ]
-    },
-    {
-      "id": "109134405",
-      "title": "Saturn sets sights on helping advice firms retool for AI era",
-      "summary": "Saturn, the technology-led transformation partner for UK financial adviser firms, has set out its ambition to help advice businesses reimagine how they operate and make the most of the AI opportunity.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111822/saturn-sets-sights-on-helping-advice-firms-retool-for-ai-era?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-01",
-      "category": "Banking",
-      "tags": [
-        "saturn",
-        "ai",
-        "uk"
       ]
     }
   ]
