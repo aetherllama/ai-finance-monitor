@@ -1,20 +1,19 @@
 {
-  "last_updated": "2026-12-10T23:52:49Z",
+  "last_updated": "2026-12-12T00:18:26Z",
   "insights": {
     "risks": [
       "Regulatory: AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says — review compliance obligations.",
-      "Trading risk: LSEG invests in AI investment research engine Reflexivity — assess algorithmic exposure.",
-      "Operational: JPMorgan creates AI lab to develop foundation models for financial markets — evaluate model governance gaps."
+      "Operational: Rogo raises $400m for financial services AI OS — evaluate model governance gaps."
     ],
     "opportunities": [
       "Payments: Karta raises $50m to bring US credit cards to affluent foreigners — potential infrastructure advantage.",
-      "Banking efficiency: JPMorgan creates AI lab to develop foundation models for financial markets — cost reduction opportunity."
+      "Banking efficiency: Rogo raises $400m for financial services AI OS — cost reduction opportunity."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 11
+      "count": 9
     },
     {
       "topic": "Risk Management",
@@ -54,6 +53,90 @@
     }
   ],
   "articles": [
+    {
+      "id": "728526533",
+      "title": "Rogo raises $400m for financial services AI OS",
+      "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-11",
+      "category": "Banking",
+      "tags": [
+        "rogo",
+        "ai os",
+        "ai"
+      ]
+    },
+    {
+      "id": "99664455",
+      "title": "Feedzai and Ciklum join forces on digital onboarding and financial crime prevention",
+      "summary": "Feedzai, the global leader in AI-native financial crime prevention, and Ciklum, a global experience engineering firm, today announced a strategic partnership to help financial institutions modernize digital onboarding, strengthen protection against fraud, scams, and financial cri…",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111948/feedzai-and-ciklum-join-forces-on-digital-onboarding-and-financial-crime-prevention?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-11",
+      "category": "Banking",
+      "tags": [
+        "feedzai",
+        "ciklum",
+        "ai"
+      ]
+    },
+    {
+      "id": "190218089",
+      "title": "Singapore’s learners are pairing agentic AI courses with critical thinking, Coursera data shows",
+      "summary": "A year ago, Coursera named Singapore the world s most AI-ready nation. This year, the online learning company is using a new measure, and the city-state comes 10th. Coursera s eighth Global Skills Report, published on 9 December, introduces an AI-Human Skills Synergy Index. It ra…",
+      "source": "e27",
+      "url": "https://e27.co/singapores-learners-are-pairing-agentic-ai-courses-with-critical-thinking-coursera-data-shows-20261211/",
+      "date": "2026-12-11",
+      "category": "Banking",
+      "tags": [
+        "singapore",
+        "ai",
+        "coursera"
+      ]
+    },
+    {
+      "id": "300311071",
+      "title": "Asian startups going global are checking their AI visibility in the wrong language",
+      "summary": "When an Asian startup starts selling in Japan, Germany or Brazil, the first market report usually comes back in English. That made sense when the report was a list of search rankings and the team in Singapore or Bengaluru reviewed it. It makes much less sense now that buyers incr…",
+      "source": "e27",
+      "url": "https://e27.co/asian-startups-going-global-are-checking-their-ai-visibility-in-the-wrong-language-20261202/",
+      "date": "2026-12-11",
+      "category": "Banking",
+      "tags": [
+        "asian",
+        "ai",
+        "when"
+      ]
+    },
+    {
+      "id": "40159926",
+      "title": "From Singapore to Africa: What it really takes to scale workplace safety AI",
+      "summary": "Workplace safety AI is often evaluated on its detection capabilities. For industrial businesses operating across remote and complex sites, an equally important consideration is whether those capabilities can be scaled and sustained under actual working conditions. A mine cannot b…",
+      "source": "e27",
+      "url": "https://e27.co/from-singapore-to-africa-what-it-really-takes-to-scale-workplace-safety-ai-20261202/",
+      "date": "2026-12-11",
+      "category": "Banking",
+      "tags": [
+        "from singapore",
+        "africa",
+        "what"
+      ]
+    },
+    {
+      "id": "113931591",
+      "title": "AI Mode now writes your customer’s shortlist. Here is the part you control",
+      "summary": "Google s conversational search is live in Singapore and Hong Kong. It brings the shortlist habit of ChatGPT and Perplexity into the search box most customers already use, and a business owner controls less of it than the SEO trade likes to say, but far more than nothing. For as l…",
+      "source": "e27",
+      "url": "https://e27.co/ai-mode-now-writes-your-customers-shortlist-here-is-the-part-you-control-20261202/",
+      "date": "2026-12-11",
+      "category": "Banking",
+      "tags": [
+        "ai mode",
+        "here",
+        "google"
+      ]
+    },
     {
       "id": "727153545",
       "title": "JPMorgan creates AI lab to develop foundation models for financial markets",
@@ -806,90 +889,6 @@
         "one",
         "southeast asian",
         "ai"
-      ]
-    },
-    {
-      "id": "385807752",
-      "title": "Qualcomm showcases edge AI innovations at Qualcomm AI Program for Innovators 2026 – APAC Demo Day",
-      "summary": "Tokyo — December 3, 2026 — Qualcomm Technologies, Inc. hosted the Qualcomm AI Program for Innovators (QAIPI) 2026 Demo Day in Tokyo, showcasing edge AI innovations developed by 15 startups from Japan, Singapore, and South Korea. The event also featured live demonstrations of AI-p…",
-      "source": "e27",
-      "url": "https://e27.co/qualcomm-showcases-edge-ai-innovations-at-qualcomm-ai-program-for-innovators-2026-apac-demo-day-20261203/",
-      "date": "2026-12-03",
-      "category": "Banking",
-      "tags": [
-        "qualcomm",
-        "ai",
-        "qualcomm ai"
-      ]
-    },
-    {
-      "id": "388618021",
-      "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
-      "summary": "OpenAI is rolling out its dots personal AI agents to ChatGPT Plus users in the UK, with comparison site MoneySuperMarket onboard as its financial services launch partner.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48845/moneysupermarket-brings-financial-services-to-dots-in-chatgpt-for-uk-launch?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-02",
-      "category": "Banking",
-      "tags": [
-        "moneysupermarket",
-        "chatgpt",
-        "uk"
-      ]
-    },
-    {
-      "id": "594865142",
-      "title": "AI minister advises Brits to open second bank account in case of cyber shutdown",
-      "summary": "Brits should consider opening a second bank account to help protect against the risk of artificial intelligence-powered cyber attacks, says the UK's AI minister.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48843/ai-minister-advises-brits-to-open-second-bank-account-in-case-of-cyber-shutdown?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-02",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "brits",
-        "uk"
-      ]
-    },
-    {
-      "id": "40016045",
-      "title": "Allica Bank revamps app with AI",
-      "summary": "Allica Bank, the digital bank built uniquely for established businesses, has demonstrated how its investment in AI-native engineering is dramatically accelerating the pace at which it can build and improve banking technology, with its latest app and online banking redesign delive…",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111843/allica-bank-revamps-app-with-ai?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-02",
-      "category": "Banking",
-      "tags": [
-        "allica bank",
-        "ai allica",
-        "bank"
-      ]
-    },
-    {
-      "id": "90344801",
-      "title": "PSE’s Chris Jones: Keep AI Agents on the Card Rails",
-      "summary": "PSE Consulting's Chris Jones argues tokenisation, not single-use virtual cards, is the clearer route for AI agents that buy on a consumer's behalf. The post PSE s Chris Jones: Keep AI Agents on the Card Rails appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/pses-chris-jones-keep-ai-agents-on-the-card-rails/",
-      "date": "2026-12-02",
-      "category": "Payments",
-      "tags": [
-        "pse",
-        "chris jones",
-        "keep ai"
-      ]
-    },
-    {
-      "id": "319265154",
-      "title": "FCA on Agentic AI: The Firm Still Answers for the Agent",
-      "summary": "The FCA says firms stay accountable when AI agents move money. Specialists who responded say that puts identity, audit trails and providers in the spotlight. The post FCA on Agentic AI: The Firm Still Answers for the Agent appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/fca-on-agentic-ai-the-firm-still-answers-for-the-agent/",
-      "date": "2026-12-02",
-      "category": "Payments",
-      "tags": [
-        "fca",
-        "agentic ai",
-        "the firm"
       ]
     }
   ]
