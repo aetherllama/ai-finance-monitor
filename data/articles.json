@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-12T22:58:31Z",
+  "last_updated": "2026-12-13T22:42:31Z",
   "insights": {
     "risks": [
       "Regulatory: AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says — review compliance obligations.",
-      "Operational: Rogo raises $400m for financial services AI OS — evaluate model governance gaps."
+      "Operational: Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs — evaluate model governance gaps."
     ],
     "opportunities": [
       "Payments: Karta raises $50m to bring US credit cards to affluent foreigners — potential infrastructure advantage.",
-      "Banking efficiency: Rogo raises $400m for financial services AI OS — cost reduction opportunity."
+      "Banking efficiency: Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs — cost reduction opportunity."
     ]
   },
   "trending": [
@@ -53,6 +53,20 @@
     }
   ],
   "articles": [
+    {
+      "id": "322700996",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+      "source": "Coindesk",
+      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "date": "2026-12-13",
+      "category": "Banking",
+      "tags": [
+        "blockchain",
+        "ai",
+        "the wyoming"
+      ]
+    },
     {
       "id": "728526533",
       "title": "Rogo raises $400m for financial services AI OS",
@@ -875,20 +889,6 @@
         "fis",
         "adyen press",
         "congress"
-      ]
-    },
-    {
-      "id": "882245654",
-      "title": "One in six Southeast Asian shoppers now finds products via AI. The rest are waiting for a sale",
-      "summary": "The chatbot has made it into the Southeast Asian shopping basket, but it is not yet at the front of the queue. Some 16 per cent of consumers in the region discovered a new product through an AI assistant in the past three months, according to Milieu Insight s Consumer Outlook Rep…",
-      "source": "e27",
-      "url": "https://e27.co/one-in-six-southeast-asian-shoppers-now-finds-products-via-ai-the-rest-are-waiting-for-a-sale-20261203/",
-      "date": "2026-12-03",
-      "category": "Banking",
-      "tags": [
-        "one",
-        "southeast asian",
-        "ai"
       ]
     }
   ]
