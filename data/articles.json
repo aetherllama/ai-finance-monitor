@@ -1,34 +1,28 @@
 {
-  "last_updated": "2026-12-13T22:42:31Z",
+  "last_updated": "2026-12-15T03:22:15Z",
   "insights": {
     "risks": [
-      "Regulatory: AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says — review compliance obligations.",
-      "Operational: Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs — evaluate model governance gaps."
+      "Operational: US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Payments: Karta raises $50m to bring US credit cards to affluent foreigners — potential infrastructure advantage.",
-      "Banking efficiency: Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs — cost reduction opportunity."
+      "Banking efficiency: US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks — cost reduction opportunity."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 9
-    },
-    {
-      "topic": "Risk Management",
-      "count": 4
+      "count": 13
     },
     {
       "topic": "Automation",
       "count": 3
     },
     {
-      "topic": "Payments AI",
-      "count": 2
+      "topic": "Risk Management",
+      "count": 3
     },
     {
-      "topic": "Regulatory AI",
+      "topic": "Payments AI",
       "count": 2
     },
     {
@@ -48,11 +42,123 @@
       "count": 1
     },
     {
-      "topic": "Credit & Underwriting",
+      "topic": "Regulatory AI",
       "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "27328435",
+      "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
+      "summary": "Big lenders bet that tech sell-off has run its course with bullish forecasts",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
+      "date": "2026-12-14",
+      "category": "Banking",
+      "tags": [
+        "us",
+        "ai",
+        "wall street"
+      ]
+    },
+    {
+      "id": "264496353",
+      "title": "Tech consultancy Klarus launches FS and insurance practice",
+      "summary": "Klarus, a specialist technology consultancy focusing on artificial intelligence (AI), has launched a dedicated Financial Services & Insurance (FS&I) practice, led by newly appointed Gary Ellison as Director.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111954/tech-consultancy-klarus-launches-fs-and-insurance-practice?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-14",
+      "category": "Banking",
+      "tags": [
+        "tech",
+        "klarus",
+        "fs"
+      ]
+    },
+    {
+      "id": "84584502",
+      "title": "Palindrome integrates with Curo to automate wealth management workflows",
+      "summary": "Agentic AI specialist Palindrome is today pleased to announce a deep integration with Curo, provider of Curo Power Platform, to automate end-to-end wealth management workflows.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111955/palindrome-integrates-with-curo-to-automate-wealth-management-workflows?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-14",
+      "category": "Banking",
+      "tags": [
+        "palindrome",
+        "curo",
+        "agentic ai"
+      ]
+    },
+    {
+      "id": "867833433",
+      "title": "Impactsure expandsxpands into Singapore",
+      "summary": "Mumbai-based Impactsure Technologies (Impactsure), a financial intelligence infrastructure and enterprise AI technology company specialising in the transformation of complex banking and financial processes, today announced the establishment of its first overseas office in Singapo…",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111956/impactsure-expandsxpands-into-singapore?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-14",
+      "category": "Banking",
+      "tags": [
+        "impactsure",
+        "singapore mumbai",
+        "impactsure technologies"
+      ]
+    },
+    {
+      "id": "641815743",
+      "title": "Lmax Group brings institutional market data to agentic finance",
+      "summary": "Lmax Group (“LMAX”), the leading global cross-asset marketplace for FX and digital assets, today announced new solutions enabling AI agents and applications to access LMAX Group market data on demand.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111959/lmax-group-brings-institutional-market-data-to-agentic-finance?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-14",
+      "category": "Banking",
+      "tags": [
+        "lmax group",
+        "lmax",
+        "fx"
+      ]
+    },
+    {
+      "id": "442516864",
+      "title": "Who Pays When an AI Agent Goes Rogue? Liability in Automated Banking",
+      "summary": "Author: A finextra community member",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33765/who-pays-when-an-ai-agent-goes-rogue-liability-in-automated-banking?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-14",
+      "category": "Banking",
+      "tags": [
+        "who pays",
+        "when",
+        "ai agent"
+      ]
+    },
+    {
+      "id": "356242651",
+      "title": "The Agent Bill Nobody Budgeted For: Who Should Carry the Cost Risk of Agentic AI in Banking?",
+      "summary": "Author: A finextra community member",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/blogposting/33762/the-agent-bill-nobody-budgeted-for-who-should-carry-the-cost-risk-of-agentic-ai-in-banking?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-14",
+      "category": "Banking",
+      "tags": [
+        "the agent",
+        "bill nobody",
+        "budgeted for"
+      ]
+    },
+    {
+      "id": "739366813",
+      "title": "Ant Group announced plans to step up its investment in Hong Kong, with a focus on artificial intelligence (AI) research and AI applications.",
+      "summary": "Ant Group announced plans to step up its investment in Hong Kong, with a focus on artificial intelligence (AI) research and AI applications.",
+      "source": "Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/news/ant-group-plans-step-hong-kong-ai-investment",
+      "date": "2026-12-14",
+      "category": "Banking",
+      "tags": [
+        "ant group",
+        "hong kong",
+        "ai"
+      ]
+    },
     {
       "id": "322700996",
       "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
@@ -778,117 +884,6 @@
         "lumin digital",
         "ai",
         "compounding growth"
-      ]
-    },
-    {
-      "id": "151578670",
-      "title": "Redwood Bank introduces automated valuations for residential buy-to-let and bridging lending",
-      "summary": "Redwood Bank has introduced automated valuation models (AVMs) for eligible residential investment/buy-to-let and bridging mortgage applications, helping brokers and landlords benefit from a simpler and more efficient lending process.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111861/redwood-bank-introduces-automated-valuations-for-residential-buy-to-let-and-bridging-lending?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-03",
-      "category": "Banking",
-      "tags": [
-        "redwood bank",
-        "avms"
-      ]
-    },
-    {
-      "id": "660071057",
-      "title": "Farther launches AI analyst",
-      "summary": "Intelligent Wealth Management firm Farther Finance Inc. (Farther), overseeing more than $21 billion in client assets[1], today unveiled Sam, embedded intelligence built into Farther’s proprietary Intelligent Wealth Platform.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111862/farther-launches-ai-analyst?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-03",
-      "category": "Banking",
-      "tags": [
-        "farther",
-        "ai",
-        "intelligent wealth"
-      ]
-    },
-    {
-      "id": "748433194",
-      "title": "2027 in Banking: Deadlines, Data and AI on Trial",
-      "summary": "Author: A finextra community member",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33649/2027-in-banking-deadlines-data-and-ai-on-trial?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-03",
-      "category": "Banking",
-      "tags": [
-        "banking",
-        "deadlines",
-        "data"
-      ]
-    },
-    {
-      "id": "65339702",
-      "title": "Narrative raises $30 Million for AI-powered compliance judgement",
-      "summary": "Narrative, a New York-based AI platform that provides a \"judgment layer\" for compliance and risk across regulated businesses such as banks and fintechs, has emerged from stealth with $30 million in funding led by Threshold Ventures and Slow Ventures.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/newsarticle/48849/narrative-raises-30-million-for-ai-powered-compliance-judgement?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-03",
-      "category": "RegTech",
-      "tags": [
-        "narrative",
-        "million",
-        "ai"
-      ]
-    },
-    {
-      "id": "66230949",
-      "title": "Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit",
-      "summary": "Subcontext sent AI assistants to 110 UK protection websites and found only 12 could complete a quote-and-buy journey. The post Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/most-uk-life-insurance-sites-fail-subcontext-ai-readiness-audit/",
-      "date": "2026-12-03",
-      "category": "Payments",
-      "tags": [
-        "most uk",
-        "life insurance",
-        "sites fail"
-      ]
-    },
-    {
-      "id": "153011715",
-      "title": "Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap",
-      "summary": "The Sharia-compliant platform, anchored in Muscat, Abu Dhabi and Hong Kong, will use the funds to scale AI-native underwriting along the Gulf-Asia The post Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap appeared first on The Fintech Times .",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/mamun-raises-3m-seed-to-bridge-gulf-asia-trade-finance-gap/",
-      "date": "2026-12-03",
-      "category": "InsurTech",
-      "tags": [
-        "mamun raises",
-        "seed",
-        "bridge gulf"
-      ]
-    },
-    {
-      "id": "902248002",
-      "title": "Banks Hold the Data AI Labs Want, and the Upper Hand",
-      "summary": "Frontier artificial intelligence models are built for general use, but making them more effective in specialized industries requires access to proprietary data and expertise. Banks, for example, hold years of lending decisions, fraud investigations and risk assessments that could…",
-      "source": "Pymnts",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/banks-hold-the-data-ai-labs-want-and-the-upper-hand/",
-      "date": "2026-12-03",
-      "category": "Banking",
-      "tags": [
-        "banks hold",
-        "data ai",
-        "labs want"
-      ]
-    },
-    {
-      "id": "525146062",
-      "title": "FIS and Adyen Press Congress on AI Liability and Scam Warnings",
-      "summary": "It was payments day on Capitol Hill Wednesday (Dec. 2). Among the stars of the show: FIS told Congress to look to existing payment rules when an artificial intelligence (AI) agent makes a purchase the customer didn’t authorize. Adyen urged lawmakers to make it easier to stop a pa…",
-      "source": "Pymnts",
-      "url": "https://www.pymnts.com/legal/2026/fis-and-adyen-press-congress-on-ai-liability-and-scam-warnings/",
-      "date": "2026-12-03",
-      "category": "Payments",
-      "tags": [
-        "fis",
-        "adyen press",
-        "congress"
       ]
     }
   ]
