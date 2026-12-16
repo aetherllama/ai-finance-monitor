@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-16T02:51:39Z",
+  "last_updated": "2026-12-16T17:51:02Z",
   "insights": {
     "risks": [
-      "Operational: Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats — evaluate model governance gaps."
+      "Operational: Top Fed official warns of threat to financial stability from AI boom — evaluate model governance gaps."
     ],
     "opportunities": [
       "Payments: Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows — potential infrastructure advantage.",
-      "Banking efficiency: Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats — cost reduction opportunity."
+      "Banking efficiency: Top Fed official warns of threat to financial stability from AI boom — cost reduction opportunity."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 11
+      "count": 12
     },
     {
       "topic": "Fraud Detection",
@@ -52,6 +52,62 @@
     }
   ],
   "articles": [
+    {
+      "id": "613562674",
+      "title": "Top Fed official warns of threat to financial stability from AI boom",
+      "summary": "Michelle Bowman, vice-chair for supervision, warns equities could tumble if returns on tech investments fall short",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+      "date": "2026-12-16",
+      "category": "Banking",
+      "tags": [
+        "top fed",
+        "ai",
+        "michelle bowman"
+      ]
+    },
+    {
+      "id": "848934640",
+      "title": "Italian AI accounting platform Sibill raises €25.6m",
+      "summary": "Sibill, the Italian AI-powered financial management, administration and accounting platform for SMEs and accounting firms, today announces the closing of a €25.6 million Series B funding round.",
+      "source": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111989/italian-ai-accounting-platform-sibill-raises-256m?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "date": "2026-12-16",
+      "category": "Banking",
+      "tags": [
+        "italian ai",
+        "sibill",
+        "smes"
+      ]
+    },
+    {
+      "id": "340638607",
+      "title": "How Emirates NBD Is Building AI into Banking at Scale",
+      "summary": "How Emirates NBD Is Building AI into Banking at Scale abeer Wed, 16 Dec 2026 - 09:12",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/ai-ml/how-emirates-nbd-building-ai-banking-scale",
+      "date": "2026-12-16",
+      "category": "Banking",
+      "tags": [
+        "how emirates",
+        "nbd is",
+        "building ai"
+      ]
+    },
+    {
+      "id": "355046630",
+      "title": "Bank of Singapore has launched the Agentic Equity Investment Opportunity Universe (AEIOU), a proprietary AI-powered equity intelligence engine to analyse stocks and identify investment opportunities.",
+      "summary": "Bank of Singapore has launched the Agentic Equity Investment Opportunity Universe (AEIOU), a proprietary AI-powered equity intelligence engine to analyse stocks and identify investment opportunities.",
+      "source": "Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/news/bank-singapore-debuts-ai-engine-analyse-over-16000-stocks",
+      "date": "2026-12-16",
+      "category": "Banking",
+      "tags": [
+        "bank",
+        "singapore",
+        "agentic equity"
+      ]
+    },
     {
       "id": "403645178",
       "title": "Banking Regulators Tell Senate Deposits Are Safe Despite AI and Quantum Threats",
@@ -832,62 +888,6 @@
         "ai",
         "this",
         "the algorithm"
-      ]
-    },
-    {
-      "id": "218639485",
-      "title": "Glia Says Reusable Authentication Will Speed Banking AI Adoption",
-      "summary": "Glia’s banking artificial intelligence (AI) platform now enables banks and credit unions to define their authentication requirements once and then reuse them across multiple AI-enabled workflows, the company said in a Monday (Dec. 7) press release. This new capability, Authentica…",
-      "source": "Pymnts",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/glia-says-reusable-authentication-will-speed-banking-ai-adoption/",
-      "date": "2026-12-07",
-      "category": "Banking",
-      "tags": [
-        "glia says",
-        "reusable authentication",
-        "will speed"
-      ]
-    },
-    {
-      "id": "775369490",
-      "title": "AI Encryption Threats Spark Panic Among Cyber Defenders",
-      "summary": "Recent information about possible AI-related risks to encryption reportedly has companies scrambling to assess their cybersecurity weaknesses. That’s according to a report Monday (Dec. 7) by the Financial Times (FT), which examines the fallout from the National Security Agency’s …",
-      "source": "Pymnts",
-      "url": "https://www.pymnts.com/cybersecurity/2026/ai-encryption-threats-spark-panic-among-cyber-defenders/",
-      "date": "2026-12-07",
-      "category": "Banking",
-      "tags": [
-        "ai encryption",
-        "threats spark",
-        "panic among"
-      ]
-    },
-    {
-      "id": "264308103",
-      "title": "Goldman Sachs Says AI Could Give Small Nations More Influence",
-      "summary": "A Goldman Sachs report argues that countries supplying the technology, capital, energy and customers behind artificial intelligence (AI) could gain influence in the global economy. However, this edge will depend on whether they turn their roles into lasting capabilities, the bank…",
-      "source": "Pymnts",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/goldman-sachs-says-ai-could-give-small-nations-more-influence/",
-      "date": "2026-12-07",
-      "category": "Banking",
-      "tags": [
-        "goldman sachs",
-        "says ai",
-        "could give"
-      ]
-    },
-    {
-      "id": "218193263",
-      "title": "Banks Grow Weary Over Cost of AI-Powered Threat Protections",
-      "summary": "Banks are growing frustrated with the cost of paying artificial intelligence companies to protect against AI-powered threats. JPMorganChase CEO Jamie Dimon has likened the situation to “buying a fire extinguisher from the arsonists,” the Financial Times (FT) reported Sunday (Dec.…",
-      "source": "Pymnts",
-      "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/",
-      "date": "2026-12-07",
-      "category": "Banking",
-      "tags": [
-        "banks grow",
-        "weary over",
-        "cost"
       ]
     }
   ]
