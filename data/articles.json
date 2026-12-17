@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-17T00:48:35Z",
+  "last_updated": "2026-12-17T14:03:16Z",
   "insights": {
     "risks": [
-      "Operational: Top Fed official warns of threat to financial stability from AI boom — evaluate model governance gaps."
+      "Operational: Think the unthinkable and nationalise AI — evaluate model governance gaps."
     ],
     "opportunities": [
       "Payments: Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows — potential infrastructure advantage.",
-      "Banking efficiency: Top Fed official warns of threat to financial stability from AI boom — cost reduction opportunity."
+      "Banking efficiency: Think the unthinkable and nationalise AI — cost reduction opportunity."
     ]
   },
   "trending": [
@@ -45,13 +45,50 @@
     {
       "topic": "Risk Management",
       "count": 1
-    },
-    {
-      "topic": "Regulatory AI",
-      "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "971537558",
+      "title": "Think the unthinkable and nationalise AI",
+      "summary": "Market forces can’t resolve the financial, ethical and existential risks",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+      "date": "2026-12-17",
+      "category": "Banking",
+      "tags": [
+        "think",
+        "ai market"
+      ]
+    },
+    {
+      "id": "624251346",
+      "title": "AI shopping agents in 2027: trust, rails and who gets the credit",
+      "summary": "AI shopping agents in 2027: trust, rails and who gets the credit ai_editor Wed, 16 Dec 2026 - 20:40",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/ai-ml/ai-shopping-agents-2027-trust-rails-and-who-gets-credit",
+      "date": "2026-12-16",
+      "category": "Banking",
+      "tags": [
+        "ai",
+        "wed",
+        "dec"
+      ]
+    },
+    {
+      "id": "603451166",
+      "title": "Grapple raises $175m to scale AI invoice-finance platform for Aus SMEs",
+      "summary": "Grapple raises $175m to scale AI invoice-finance platform for Aus SMEs ai_editor Wed, 16 Dec 2026 - 05:30",
+      "source": "The Fintech Times",
+      "url": "https://thefintechtimes.com/lending/grapple-raises-175m-scale-ai-invoice-finance-platform-aus-smes",
+      "date": "2026-12-16",
+      "category": "Banking",
+      "tags": [
+        "grapple",
+        "ai",
+        "aus smes"
+      ]
+    },
     {
       "id": "613562674",
       "title": "Top Fed official warns of threat to financial stability from AI boom",
@@ -846,48 +883,6 @@
         "redberry",
         "ai",
         "each"
-      ]
-    },
-    {
-      "id": "124956274",
-      "title": "AlphaSense inks agreement with Deutsche Bank to deliver AI-powered market intelligence",
-      "summary": "AlphaSense, the AI platform redefining market intelligence for the business and financial world, today announced an enterprise agreement with Deutsche Bank to expand access to AlphaSense’s AI market intelligence and research.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111877/alphasense-inks-agreement-with-deutsche-bank-to-deliver-ai-powered-market-intelligence?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-07",
-      "category": "Banking",
-      "tags": [
-        "alphasense",
-        "deutsche bank",
-        "ai"
-      ]
-    },
-    {
-      "id": "840149375",
-      "title": "Algorithms Under Scrutiny: Regulating AI in Finance Across the UK, USA, Austria, and EU",
-      "summary": "Author: A finextra community member",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/blogposting/33677/algorithms-under-scrutiny-regulating-ai-in-finance-across-the-uk-usa-austria-and-eu?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-07",
-      "category": "Banking",
-      "tags": [
-        "algorithms under",
-        "scrutiny",
-        "regulating ai"
-      ]
-    },
-    {
-      "id": "723366103",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear…",
-      "source": "MIT Tech Review",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "date": "2026-12-07",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "this",
-        "the algorithm"
       ]
     }
   ]
