@@ -1,7 +1,8 @@
 {
-  "last_updated": "2026-12-17T14:03:16Z",
+  "last_updated": "2026-12-17T22:42:13Z",
   "insights": {
     "risks": [
+      "Trading risk: Nasdaq soars as traders pivot back into AI stocks in late-year rally — assess algorithmic exposure.",
       "Operational: Think the unthinkable and nationalise AI — evaluate model governance gaps."
     ],
     "opportunities": [
@@ -12,7 +13,7 @@
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 12
+      "count": 11
     },
     {
       "topic": "Fraud Detection",
@@ -20,10 +21,6 @@
     },
     {
       "topic": "Automation",
-      "count": 2
-    },
-    {
-      "topic": "Payments AI",
       "count": 2
     },
     {
@@ -39,15 +36,29 @@
       "count": 1
     },
     {
-      "topic": "Stablecoin AI",
+      "topic": "Payments AI",
       "count": 1
     },
     {
-      "topic": "Risk Management",
+      "topic": "Stablecoin AI",
       "count": 1
     }
   ],
   "articles": [
+    {
+      "id": "314376272",
+      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+      "summary": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+      "date": "2026-12-17",
+      "category": "Trading",
+      "tags": [
+        "nasdaq",
+        "ai",
+        "nvidia"
+      ]
+    },
     {
       "id": "971537558",
       "title": "Think the unthinkable and nationalise AI",
@@ -869,20 +880,6 @@
         "why",
         "ai",
         "most ai"
-      ]
-    },
-    {
-      "id": "353117028",
-      "title": "Redberry launches insurance for payments AI agents",
-      "summary": "Redberry, the AI risk specialist insuring AI agents, is launching a liability policy for businesses that let agents act on their behalf, often without human oversight. Each policy is priced on the risk level of the individual agent.",
-      "source": "Finextra",
-      "url": "https://www.finextra.com/pressarticle/111873/redberry-launches-insurance-for-payments-ai-agents?utm_medium=rssfinextra&utm_source=finextrafeed",
-      "date": "2026-12-07",
-      "category": "Banking",
-      "tags": [
-        "redberry",
-        "ai",
-        "each"
       ]
     }
   ]
