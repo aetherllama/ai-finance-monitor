@@ -1,12 +1,11 @@
 {
-  "last_updated": "2026-12-17T22:42:13Z",
+  "last_updated": "2026-12-18T13:42:31Z",
   "insights": {
     "risks": [
-      "Trading risk: Nasdaq soars as traders pivot back into AI stocks in late-year rally — assess algorithmic exposure.",
+      "Trading risk: LionsBot lands US$84.4M from Freudenberg to turn cleaning robots into a physical AI play — assess algorithmic exposure.",
       "Operational: Think the unthinkable and nationalise AI — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Payments: Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows — potential infrastructure advantage.",
       "Banking efficiency: Think the unthinkable and nationalise AI — cost reduction opportunity."
     ]
   },
@@ -45,6 +44,20 @@
     }
   ],
   "articles": [
+    {
+      "id": "63838489",
+      "title": "LionsBot lands US$84.4M from Freudenberg to turn cleaning robots into a physical AI play",
+      "summary": "For a company whose machines scrub the floors of IKEA stores and Frankfurt Airport, LionsBot International has found a fitting backer. The Singapore-born robotics firm has secured investment from Germany s Freudenberg Group in a US$84.4 million Series B2 round. Freudenberg is an …",
+      "source": "e27",
+      "url": "https://e27.co/lionsbot-lands-us84-4m-from-freudenberg-to-turn-cleaning-robots-into-a-physical-ai-play-20261218/",
+      "date": "2026-12-18",
+      "category": "Trading",
+      "tags": [
+        "lionsbot",
+        "us",
+        "freudenberg"
+      ]
+    },
     {
       "id": "314376272",
       "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
@@ -866,20 +879,6 @@
         "asean",
         "ai",
         "maybank"
-      ]
-    },
-    {
-      "id": "301633045",
-      "title": "Why the next wave of AI video starts with building the set?",
-      "summary": "Most AI video is still done up frame by frame. Grounding it in a 3D world could finally make it reliable enough for brands, tourism and Southeast Asia s creative studios. Recently, one of our long-term collaborators showed me his phone, and a tiny Singapore came to life on it. Fa…",
-      "source": "e27",
-      "url": "https://e27.co/why-the-next-wave-of-ai-video-starts-with-building-the-set-20261202/",
-      "date": "2026-12-08",
-      "category": "Banking",
-      "tags": [
-        "why",
-        "ai",
-        "most ai"
       ]
     }
   ]
