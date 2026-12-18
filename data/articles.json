@@ -1,29 +1,30 @@
 {
-  "last_updated": "2026-12-18T13:42:31Z",
+  "last_updated": "2026-12-18T22:40:06Z",
   "insights": {
     "risks": [
-      "Trading risk: LionsBot lands US$84.4M from Freudenberg to turn cleaning robots into a physical AI play — assess algorithmic exposure.",
-      "Operational: Think the unthinkable and nationalise AI — evaluate model governance gaps."
+      "Trading risk: Robinhood users trading with Grok AI can opt out of human controls — assess algorithmic exposure.",
+      "Operational: Does Your Industry Have Its Own Central Bank? — evaluate model governance gaps."
     ],
     "opportunities": [
-      "Banking efficiency: Think the unthinkable and nationalise AI — cost reduction opportunity."
+      "Payments: Stripe Lets AI Shopping Agents Take a Cut of Sales — potential infrastructure advantage.",
+      "Banking efficiency: Does Your Industry Have Its Own Central Bank? — cost reduction opportunity."
     ]
   },
   "trending": [
     {
       "topic": "AI Agents",
-      "count": 11
+      "count": 10
     },
     {
       "topic": "Fraud Detection",
       "count": 2
     },
     {
-      "topic": "Automation",
-      "count": 2
+      "topic": "Machine Learning",
+      "count": 1
     },
     {
-      "topic": "Machine Learning",
+      "topic": "Automation",
       "count": 1
     },
     {
@@ -44,6 +45,48 @@
     }
   ],
   "articles": [
+    {
+      "id": "411446430",
+      "title": "Robinhood users trading with Grok AI can opt out of human controls",
+      "summary": "Retail-focused brokerages are competing to make AI available to traders",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+      "date": "2026-12-18",
+      "category": "Trading",
+      "tags": [
+        "robinhood",
+        "grok ai",
+        "retail"
+      ]
+    },
+    {
+      "id": "797240647",
+      "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
+      "summary": "One of the biggest challenges facing companies building artificial intelligence (AI) agents is how to generate enough revenue to justify the computing costs of operating them. For shopping agents, earning commissions on the purchases they facilitate offers a potential solution, b…",
+      "source": "Pymnts",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+      "date": "2026-12-18",
+      "category": "Payments",
+      "tags": [
+        "stripe lets",
+        "ai shopping",
+        "agents take"
+      ]
+    },
+    {
+      "id": "923291754",
+      "title": "Does Your Industry Have Its Own Central Bank?",
+      "summary": "The most powerful company in an industry isn’t always the one that sets prices. It’s often the one setting payment terms. Nvidia’s third-quarter 2027 financial report, filed with the Securities and Exchange Commission Dec. 9, outlined that reality in the typically hyperbolic term…",
+      "source": "Pymnts",
+      "url": "https://www.pymnts.com/news/b2b-payments/2026/does-your-industry-have-its-own-central-bank/",
+      "date": "2026-12-18",
+      "category": "Banking",
+      "tags": [
+        "does your",
+        "industry have",
+        "its own"
+      ]
+    },
     {
       "id": "63838489",
       "title": "LionsBot lands US$84.4M from Freudenberg to turn cleaning robots into a physical AI play",
@@ -837,48 +880,6 @@
         "appcharge",
         "psp",
         "ai"
-      ]
-    },
-    {
-      "id": "83851361",
-      "title": "AI could speed up financial exclusion, warn UK lending leaders",
-      "summary": "AI could speed up financial exclusion, warn UK lending leaders ai_editor Tue, 8 Dec 2026 - 06:19",
-      "source": "The Fintech Times",
-      "url": "https://thefintechtimes.com/lending/ai-could-speed-financial-exclusion-warn-uk-lending-leaders",
-      "date": "2026-12-08",
-      "category": "Banking",
-      "tags": [
-        "ai",
-        "uk",
-        "tue"
-      ]
-    },
-    {
-      "id": "318217939",
-      "title": "California Scrutinizes Bank Terms That Put AI Agent Losses on Customers",
-      "summary": "California is examining whether major U.S. banks are unfairly shifting liability for losses to customers who let artificial intelligence agents access their accounts. The scrutiny puts a practical question before banks and regulators as automated tools move from tracking spending…",
-      "source": "Pymnts",
-      "url": "https://www.pymnts.com/legal/2026/california-scrutinizes-bank-terms-that-put-ai-agent-losses-on-customers/",
-      "date": "2026-12-08",
-      "category": "Banking",
-      "tags": [
-        "california scrutinizes",
-        "bank terms",
-        "that put"
-      ]
-    },
-    {
-      "id": "58018737",
-      "title": "ASEAN’s AI boom meets its first speed bump as Maybank sees growth easing in 2027",
-      "summary": "For two years, Southeast Asia s growth story has had a simple plot. American hyperscalers pour money into server halls, chips move through Malaysian and Singaporean ports, and the GDP figures take care of themselves. Maybank Investment Bank s 2027 outlook suggests the plot is get…",
-      "source": "e27",
-      "url": "https://e27.co/aseans-ai-boom-meets-its-first-speed-bump-as-maybank-sees-growth-easing-in-2027-20261208/",
-      "date": "2026-12-08",
-      "category": "Banking",
-      "tags": [
-        "asean",
-        "ai",
-        "maybank"
       ]
     }
   ]
